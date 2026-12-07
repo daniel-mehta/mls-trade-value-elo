@@ -1,11 +1,11 @@
 {
   "schemaVersion": 4,
   "humanReadableLabel": "MLS 2026/2025 | roster snapshot 2026-09-15",
-  "dataVersion": "sha256:55bea79ed56219c719e810afdc960390776f56b181061ad30d18ccfb6f025111",
+  "dataVersion": "sha256:164e74eccef78c7e5e4794f35f75182f7172a67e180aefe161218f5511e9c602",
   "competition": "MLS",
   "season": 2026,
   "previousSeason": 2025,
-  "generatedAt": "2026-11-30T08:42:28.775Z",
+  "generatedAt": "2026-12-07T08:35:13.829Z",
   "statisticsThrough": null,
   "sources": [
     {
@@ -13,8 +13,8 @@
       "sourceType": "api",
       "endpointOrRepository": "https://app.americansocceranalysis.com/api/v1/mls/goalkeepers/goals-added?season_name=2025&split_by_seasons=true&split_by_teams=true",
       "season": 2025,
-      "retrievedAt": "2026-11-30T08:42:13.076Z",
-      "contentSha256": "d3add1225e16d6c64ab6d8d470283b902dba867f18c341d146a6260043e84411",
+      "retrievedAt": "2026-12-07T08:34:54.046Z",
+      "contentSha256": "79ae94c3aa4fe9a5034e387267c48f5f53c123d430c1fa202e64fe4c1d23a7db",
       "status": "available",
       "rowCount": 68
     },
@@ -23,8 +23,8 @@
       "sourceType": "api",
       "endpointOrRepository": "https://app.americansocceranalysis.com/api/v1/mls/goalkeepers/goals-added?season_name=2026&split_by_seasons=true&split_by_teams=true",
       "season": 2026,
-      "retrievedAt": "2026-11-30T08:42:16.153Z",
-      "contentSha256": "58681445529f538f052b590107bff2527655b0be9874be7d9e59fb7a2f8ab9eb",
+      "retrievedAt": "2026-12-07T08:34:50.932Z",
+      "contentSha256": "765bd59559240cd1677c6f382540f6d137c9dad6242ea02ac354bb8a6e466ca6",
       "status": "available",
       "rowCount": 62
     },
@@ -33,7 +33,7 @@
       "sourceType": "api",
       "endpointOrRepository": "https://app.americansocceranalysis.com/api/v1/mls/goalkeepers/xgoals?season_name=2025&split_by_seasons=true&split_by_teams=true",
       "season": 2025,
-      "retrievedAt": "2026-11-30T08:42:18.267Z",
+      "retrievedAt": "2026-12-07T08:34:53.900Z",
       "contentSha256": "1fae64f03efcc0616f1950c3f82ee587dd0439dacf265bc87eec1fa532ea0607",
       "status": "available",
       "rowCount": 68
@@ -43,8 +43,8 @@
       "sourceType": "api",
       "endpointOrRepository": "https://app.americansocceranalysis.com/api/v1/mls/goalkeepers/xgoals?season_name=2026&split_by_seasons=true&split_by_teams=true",
       "season": 2026,
-      "retrievedAt": "2026-11-30T08:42:15.992Z",
-      "contentSha256": "5dcaf2f2eb16b90cec4d775bbda6d48e62ff9bc8d1c52aa5d529c556c33f08e6",
+      "retrievedAt": "2026-12-07T08:34:50.818Z",
+      "contentSha256": "2f704063ceb7b4ea2253c9fae74ea6a695bc93b221b2e76f0867a99927313ae3",
       "status": "available",
       "rowCount": 62
     },
@@ -53,8 +53,8 @@
       "sourceType": "api",
       "endpointOrRepository": "https://app.americansocceranalysis.com/api/v1/mls/players/goals-added?season_name=2025&split_by_seasons=true&split_by_teams=true",
       "season": 2025,
-      "retrievedAt": "2026-11-30T08:42:18.120Z",
-      "contentSha256": "2a574e0fbcf0f147c2246a1db262b8977185221e4b11cf86e1b9b1d902ee3994",
+      "retrievedAt": "2026-12-07T08:34:53.845Z",
+      "contentSha256": "a77f678999ac5730003056634aa7a02d261c408304c8d1de2a09e7149399372d",
       "status": "available",
       "rowCount": 818
     },
@@ -63,8 +63,8 @@
       "sourceType": "api",
       "endpointOrRepository": "https://app.americansocceranalysis.com/api/v1/mls/players/goals-added?season_name=2026&split_by_seasons=true&split_by_teams=true",
       "season": 2026,
-      "retrievedAt": "2026-11-30T08:42:20.084Z",
-      "contentSha256": "b20415f157de285b873ed63eef2d569793449d12a52ae73240ab3f1bb1e808a6",
+      "retrievedAt": "2026-12-07T08:34:55.850Z",
+      "contentSha256": "b808bfeb94cddc16ee8c0dc2fe9e6e6d65dc73dba88916ad6dc7596e4a847b9b",
       "status": "available",
       "rowCount": 853
     },
@@ -73,8 +73,8 @@
       "sourceType": "api",
       "endpointOrRepository": "https://app.americansocceranalysis.com/api/v1/mls/players",
       "season": null,
-      "retrievedAt": "2026-11-30T08:42:12.505Z",
-      "contentSha256": "77c7da01a6857faca95eb10eee8472bef9abaef4830fced1867f90e2972a8813",
+      "retrievedAt": "2026-12-07T08:34:46.622Z",
+      "contentSha256": "afba168760ce1c9d8aa3c3d4c4bda7137f4655c94517875b8dbc37683aec29eb",
       "status": "available",
       "rowCount": 3641
     },
@@ -83,7 +83,7 @@
       "sourceType": "repository",
       "endpointOrRepository": "https://github.com/American-Soccer-Analysis/mls-roster-profiles",
       "season": 2026,
-      "retrievedAt": "2026-11-30T08:42:21.896Z",
+      "retrievedAt": "2026-12-07T08:35:03.317Z",
       "contentSha256": "76b2473574fae9410da82942e04db81f3f2223334b68612ac15d564d31b37ce4",
       "status": "available",
       "rowCount": 967
@@ -93,7 +93,7 @@
       "sourceType": "api",
       "endpointOrRepository": "https://app.americansocceranalysis.com/api/v1/mls/players/salaries?season_name=2025",
       "season": 2025,
-      "retrievedAt": "2026-11-30T08:42:20.963Z",
+      "retrievedAt": "2026-12-07T08:35:01.440Z",
       "contentSha256": "896f044774ade09615a657a17548eba776da34e6d0812aa0cbe7c4cf1f4f86b2",
       "status": "available",
       "rowCount": 1848
@@ -103,7 +103,7 @@
       "sourceType": "api",
       "endpointOrRepository": "https://app.americansocceranalysis.com/api/v1/mls/players/salaries?season_name=2026",
       "season": 2026,
-      "retrievedAt": "2026-11-30T08:42:21.017Z",
+      "retrievedAt": "2026-12-07T08:35:01.370Z",
       "contentSha256": "d59ad9916ba60a1c6b895ca7c24d8bed61a1bf1948b6d472951b252bb70ebff9",
       "status": "available",
       "rowCount": 916
@@ -113,7 +113,7 @@
       "sourceType": "api",
       "endpointOrRepository": "https://app.americansocceranalysis.com/api/v1/mls/teams",
       "season": null,
-      "retrievedAt": "2026-11-30T08:42:12.577Z",
+      "retrievedAt": "2026-12-07T08:34:46.717Z",
       "contentSha256": "971ec39604ffa099b59bb516913416fbe8592b9798c240d6b9739fa83aa26771",
       "status": "available",
       "rowCount": 31
@@ -123,7 +123,7 @@
       "sourceType": "api",
       "endpointOrRepository": "https://app.americansocceranalysis.com/api/v1/mls/players/xgoals?season_name=2025&split_by_seasons=true&split_by_teams=true",
       "season": 2025,
-      "retrievedAt": "2026-11-30T08:42:13.757Z",
+      "retrievedAt": "2026-12-07T08:34:51.732Z",
       "contentSha256": "a85feaa50a32fed88ff3ffb316365bed5e6193e7fd45b8cae545cf30f4aa0991",
       "status": "available",
       "rowCount": 886
@@ -133,8 +133,8 @@
       "sourceType": "api",
       "endpointOrRepository": "https://app.americansocceranalysis.com/api/v1/mls/players/xgoals?season_name=2026&split_by_seasons=true&split_by_teams=true",
       "season": 2026,
-      "retrievedAt": "2026-11-30T08:42:15.156Z",
-      "contentSha256": "41103a50797b98342af6eaa46150ffa3de8c7ab9de8304c328b7d3f5ee7b35ed",
+      "retrievedAt": "2026-12-07T08:34:52.351Z",
+      "contentSha256": "0514b1dbcd559a772da7ab41e3c28bcee33bfd25cb36926534018390c13dc22d",
       "status": "available",
       "rowCount": 915
     },
@@ -143,7 +143,7 @@
       "sourceType": "api",
       "endpointOrRepository": "https://app.americansocceranalysis.com/api/v1/mls/players/xpass?season_name=2025&split_by_seasons=true&split_by_teams=true",
       "season": 2025,
-      "retrievedAt": "2026-11-30T08:42:15.826Z",
+      "retrievedAt": "2026-12-07T08:34:56.487Z",
       "contentSha256": "df916114b238f046ca44ae6813f5079c9365314ecde0521009aac4f6480a8dd3",
       "status": "available",
       "rowCount": 886
@@ -153,8 +153,8 @@
       "sourceType": "api",
       "endpointOrRepository": "https://app.americansocceranalysis.com/api/v1/mls/players/xpass?season_name=2026&split_by_seasons=true&split_by_teams=true",
       "season": 2026,
-      "retrievedAt": "2026-11-30T08:42:14.511Z",
-      "contentSha256": "8f988e29c339ffd35ca01d25018902472b22512b01544182d11eb16154ae3bb2",
+      "retrievedAt": "2026-12-07T08:34:50.687Z",
+      "contentSha256": "bc1dd7ab33af272d426a06a5ac3fd357c43f5fa95e24347764175aea70787554",
       "status": "available",
       "rowCount": 915
     }
@@ -410,13 +410,13 @@
       "position": "DM",
       "currentSeason": {
         "season": 2026,
-        "minutes": 82,
+        "minutes": 107,
         "goals": 1,
         "assists": 0,
-        "xGoals": 0.1569,
+        "xGoals": 0.2315,
         "xAssists": 0.0968,
         "keyPasses": 1,
-        "goalsAdded": 0.324
+        "goalsAdded": 0.49770000000000003
       }
     },
     {
@@ -699,13 +699,13 @@
       "guaranteedCompensation": 705746,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2035,
+        "minutes": 2063,
         "goals": 2,
         "assists": 1,
         "xGoals": 1.9945,
         "xAssists": 1.3534,
         "keyPasses": 16,
-        "goalsAdded": 2.4223999999999997
+        "goalsAdded": 2.3985000000000003
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -1313,13 +1313,13 @@
       "position": "DM",
       "currentSeason": {
         "season": 2026,
-        "minutes": 693,
+        "minutes": 722,
         "goals": 2,
         "assists": 1,
         "xGoals": 1.0508,
         "xAssists": 0.1754,
         "keyPasses": 3,
-        "goalsAdded": 0.4376
+        "goalsAdded": 0.3413
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -1844,17 +1844,17 @@
       "teamId": "wvq9B9wQWn",
       "teamName": "St. Louis City SC",
       "teamAbbreviation": "STL",
-      "positionGroup": "MID",
-      "position": "CM",
+      "positionGroup": "FWD",
+      "position": "W",
       "currentSeason": {
         "season": 2026,
-        "minutes": 928,
-        "goals": 0,
+        "minutes": 1130,
+        "goals": 1,
         "assists": 5,
-        "xGoals": 0.6457,
-        "xAssists": 3.2061,
-        "keyPasses": 19,
-        "goalsAdded": 2.7645999999999997
+        "xGoals": 1.3348,
+        "xAssists": 3.7602,
+        "keyPasses": 26,
+        "goalsAdded": 3.6418
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -1991,13 +1991,13 @@
       "guaranteedCompensation": 995311,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2146,
+        "minutes": 2280,
         "goals": 5,
         "assists": 2,
         "xGoals": 3.0333,
-        "xAssists": 2.5755,
-        "keyPasses": 17,
-        "goalsAdded": 4.6715
+        "xAssists": 2.6573,
+        "keyPasses": 19,
+        "goalsAdded": 4.6568000000000005
       },
       "previousSeason": {
         "season": 2025,
@@ -2168,13 +2168,13 @@
       "position": "W",
       "currentSeason": {
         "season": 2026,
-        "minutes": 1353,
-        "goals": 3,
-        "assists": 4,
-        "xGoals": 3.3623,
-        "xAssists": 4.4941,
-        "keyPasses": 28,
-        "goalsAdded": 4.9992
+        "minutes": 1447,
+        "goals": 4,
+        "assists": 5,
+        "xGoals": 3.5586,
+        "xAssists": 4.6613,
+        "keyPasses": 30,
+        "goalsAdded": 5.4122
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -2319,7 +2319,7 @@
         "xGoals": 0.0147,
         "xAssists": 0.3167,
         "keyPasses": 4,
-        "goalsAdded": 0.4793
+        "goalsAdded": 0.4781
       },
       "previousSeason": {
         "season": 2025,
@@ -2483,13 +2483,13 @@
       "position": "FB",
       "currentSeason": {
         "season": 2026,
-        "minutes": 887,
+        "minutes": 990,
         "goals": 3,
         "assists": 2,
-        "xGoals": 1.3123,
-        "xAssists": 1.4525,
-        "keyPasses": 9,
-        "goalsAdded": 1.3417
+        "xGoals": 1.7647,
+        "xAssists": 1.519,
+        "keyPasses": 11,
+        "goalsAdded": 1.6599
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -2628,7 +2628,7 @@
       "guaranteedCompensation": 1181250,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3246,
+        "minutes": 3345,
         "goals": 0,
         "assists": 0,
         "xGoals": 0,
@@ -2647,20 +2647,20 @@
       "goalkeeperMetrics": {
         "currentSeason": {
           "season": 2026,
-          "shotsFaced": 112,
-          "goalsConceded": 45,
-          "saves": 66,
-          "xGoalsFaced": 42.4363,
-          "goalsMinusXGoalsFaced": 2.5637,
+          "shotsFaced": 115,
+          "goalsConceded": 47,
+          "saves": 67,
+          "xGoalsFaced": 43.5065,
+          "goalsMinusXGoalsFaced": 3.4935,
           "goalsAddedByAction": {
             "claiming": 0.112,
-            "fielding": 0.025,
-            "handling": -0.1484,
-            "passing": 1.8973,
-            "shotstopping": -2.5637,
+            "fielding": 0.0188,
+            "handling": -0.1235,
+            "passing": 1.9231,
+            "shotstopping": -3.4935,
             "sweeping": 0.1644
           },
-          "goalsAdded": -0.5133999999999999
+          "goalsAdded": -1.3986999999999996
         },
         "previousSeason": {
           "season": 2025,
@@ -2742,7 +2742,7 @@
         "xGoals": 0.1198,
         "xAssists": 0.036,
         "keyPasses": 1,
-        "goalsAdded": 0.8593
+        "goalsAdded": 0.855
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -2932,7 +2932,7 @@
         "xGoals": 2.1322,
         "xAssists": 3.8187,
         "keyPasses": 24,
-        "goalsAdded": 3.1990999999999996
+        "goalsAdded": 3.1242
       },
       "previousSeason": {
         "season": 2025,
@@ -2991,13 +2991,13 @@
       "guaranteedCompensation": 281400,
       "currentSeason": {
         "season": 2026,
-        "minutes": 711,
+        "minutes": 811,
         "goals": 0,
         "assists": 0,
         "xGoals": 0.1398,
         "xAssists": 0.3089,
         "keyPasses": 2,
-        "goalsAdded": 1.3255
+        "goalsAdded": 1.3723
       },
       "previousSeason": {
         "season": 2025,
@@ -3061,12 +3061,12 @@
           "goalsAddedByAction": {
             "claiming": 0.0044,
             "fielding": -0.2597,
-            "handling": 0.1732,
-            "passing": 0.3159,
+            "handling": 0.1555,
+            "passing": 0.3158,
             "shotstopping": -1.9601,
             "sweeping": 0.007
           },
-          "goalsAdded": -1.7192999999999996
+          "goalsAdded": -1.7370999999999996
         },
         "previousSeason": {
           "season": 2025,
@@ -3273,13 +3273,13 @@
       "guaranteedCompensation": 971944,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1783,
+        "minutes": 1807,
         "goals": 1,
         "assists": 0,
         "xGoals": 0.7343,
-        "xAssists": 0.6947,
-        "keyPasses": 10,
-        "goalsAdded": 3.0486999999999997
+        "xAssists": 0.9559,
+        "keyPasses": 12,
+        "goalsAdded": 3.2260999999999997
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -3340,13 +3340,13 @@
       "guaranteedCompensation": 1153333,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2434,
+        "minutes": 2538,
         "goals": 0,
         "assists": 2,
-        "xGoals": 0.7085,
+        "xGoals": 0.73,
         "xAssists": 0.6939,
         "keyPasses": 17,
-        "goalsAdded": 2.4539
+        "goalsAdded": 2.63
       },
       "previousSeason": {
         "season": 2025,
@@ -3385,13 +3385,13 @@
       "guaranteedCompensation": 727632,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1301,
+        "minutes": 1306,
         "goals": 0,
         "assists": 1,
         "xGoals": 1.1459,
         "xAssists": 1.5151,
         "keyPasses": 10,
-        "goalsAdded": 1.3622
+        "goalsAdded": 1.3879000000000001
       },
       "previousSeason": {
         "season": 2025,
@@ -3521,10 +3521,10 @@
         "minutes": 2549,
         "goals": 3,
         "assists": 7,
-        "xGoals": 1.6046,
-        "xAssists": 4.7969,
+        "xGoals": 1.5728,
+        "xAssists": 4.7802,
         "keyPasses": 39,
-        "goalsAdded": 6.3466000000000005
+        "goalsAdded": 6.318300000000001
       },
       "previousSeason": {
         "season": 2025,
@@ -3857,7 +3857,7 @@
         "xGoals": 2.2363,
         "xAssists": 3.7159,
         "keyPasses": 39,
-        "goalsAdded": 4.8849
+        "goalsAdded": 4.892200000000001
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -3948,13 +3948,13 @@
       "guaranteedCompensation": 832676,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2001,
+        "minutes": 2110,
         "goals": 0,
         "assists": 0,
-        "xGoals": 1.4675,
-        "xAssists": 0.1552,
-        "keyPasses": 2,
-        "goalsAdded": 2.1871
+        "xGoals": 1.8846,
+        "xAssists": 0.4389,
+        "keyPasses": 5,
+        "goalsAdded": 2.2957
       },
       "previousSeason": {
         "season": 2025,
@@ -4214,13 +4214,13 @@
       "position": "W",
       "currentSeason": {
         "season": 2026,
-        "minutes": 846,
+        "minutes": 877,
         "goals": 1,
         "assists": 0,
-        "xGoals": 2.4857,
+        "xGoals": 2.7899,
         "xAssists": 2.4715,
         "keyPasses": 11,
-        "goalsAdded": 1.8322999999999998
+        "goalsAdded": 1.9877
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -4354,13 +4354,13 @@
       "guaranteedCompensation": 958379,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2609,
+        "minutes": 2718,
         "goals": 0,
         "assists": 1,
-        "xGoals": 0.464,
+        "xGoals": 0.6023,
         "xAssists": 0.9723,
         "keyPasses": 12,
-        "goalsAdded": 3.1087
+        "goalsAdded": 3.3007999999999997
       },
       "previousSeason": {
         "season": 2025,
@@ -4398,13 +4398,13 @@
       "guaranteedCompensation": 833333,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3100,
+        "minutes": 3200,
         "goals": 3,
         "assists": 6,
         "xGoals": 2.0268,
-        "xAssists": 5.5567,
-        "keyPasses": 51,
-        "goalsAdded": 5.8375
+        "xAssists": 5.739,
+        "keyPasses": 52,
+        "goalsAdded": 5.8819
       },
       "previousSeason": {
         "season": 2025,
@@ -4442,13 +4442,13 @@
       "guaranteedCompensation": 539630,
       "currentSeason": {
         "season": 2026,
-        "minutes": 627,
+        "minutes": 631,
         "goals": 1,
         "assists": 1,
         "xGoals": 2.0196,
         "xAssists": 1.0283,
         "keyPasses": 10,
-        "goalsAdded": 1.8756
+        "goalsAdded": 1.8905999999999998
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -4476,13 +4476,13 @@
       "guaranteedCompensation": 474800,
       "currentSeason": {
         "season": 2026,
-        "minutes": 872,
+        "minutes": 881,
         "goals": 3,
-        "assists": 2,
+        "assists": 3,
         "xGoals": 4.1915,
-        "xAssists": 1.3457,
-        "keyPasses": 7,
-        "goalsAdded": 3.3229
+        "xAssists": 1.6433,
+        "keyPasses": 9,
+        "goalsAdded": 3.448
       },
       "previousSeason": {
         "season": 2025,
@@ -4682,13 +4682,13 @@
       "guaranteedCompensation": 249996,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2895,
-        "goals": 4,
+        "minutes": 3080,
+        "goals": 5,
         "assists": 6,
-        "xGoals": 4.9055,
-        "xAssists": 4.8657,
-        "keyPasses": 38,
-        "goalsAdded": 6.301699999999999
+        "xGoals": 5.1725,
+        "xAssists": 4.9714,
+        "keyPasses": 39,
+        "goalsAdded": 7.1488
       },
       "previousSeason": {
         "season": 2025,
@@ -4762,13 +4762,13 @@
       "guaranteedCompensation": 149667,
       "currentSeason": {
         "season": 2026,
-        "minutes": 764,
+        "minutes": 859,
         "goals": 1,
         "assists": 0,
         "xGoals": 0.6861,
         "xAssists": 0.7739,
         "keyPasses": 11,
-        "goalsAdded": 1.1727
+        "goalsAdded": 1.3452
       },
       "previousSeason": {
         "season": 2025,
@@ -4974,13 +4974,13 @@
       "guaranteedCompensation": 478700,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2165,
+        "minutes": 2279,
         "goals": 1,
         "assists": 0,
         "xGoals": 2.0048,
         "xAssists": 1.7403,
         "keyPasses": 16,
-        "goalsAdded": 3.4768
+        "goalsAdded": 3.4333
       },
       "previousSeason": {
         "season": 2025,
@@ -5017,13 +5017,13 @@
       "guaranteedCompensation": 281000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2045,
+        "minutes": 2085,
         "goals": 0,
         "assists": 2,
-        "xGoals": 2.4562,
+        "xGoals": 2.5903,
         "xAssists": 2.2454,
         "keyPasses": 19,
-        "goalsAdded": 4.3048
+        "goalsAdded": 4.3319
       },
       "previousSeason": {
         "season": 2025,
@@ -5605,13 +5605,13 @@
       "position": "ST",
       "currentSeason": {
         "season": 2026,
-        "minutes": 1341,
+        "minutes": 1444,
         "goals": 6,
         "assists": 2,
-        "xGoals": 4.0185,
+        "xGoals": 4.3392,
         "xAssists": 2.8864,
         "keyPasses": 25,
-        "goalsAdded": 3.527
+        "goalsAdded": 3.8824
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -6210,17 +6210,17 @@
           "shotsFaced": 123,
           "goalsConceded": 25,
           "saves": 93,
-          "xGoalsFaced": 38.9374,
-          "goalsMinusXGoalsFaced": -13.9374,
+          "xGoalsFaced": 38.9184,
+          "goalsMinusXGoalsFaced": -13.9184,
           "goalsAddedByAction": {
             "claiming": -0.3961,
-            "fielding": 0.0528,
-            "handling": 0.1022,
-            "passing": 2.0615,
-            "shotstopping": 13.9374,
-            "sweeping": -0.0013
+            "fielding": 0.0529,
+            "handling": 0.0585,
+            "passing": 2.0642,
+            "shotstopping": 13.9184,
+            "sweeping": -0.0001
           },
-          "goalsAdded": 15.7565
+          "goalsAdded": 15.6978
         }
       },
       "rosterProfile": {
@@ -6248,13 +6248,13 @@
       "guaranteedCompensation": 1065000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2916,
-        "goals": 20,
+        "minutes": 2945,
+        "goals": 21,
         "assists": 1,
-        "xGoals": 22.3534,
+        "xGoals": 22.7815,
         "xAssists": 2.5119,
         "keyPasses": 30,
-        "goalsAdded": 8.6845
+        "goalsAdded": 8.921399999999998
       },
       "previousSeason": {
         "season": 2025,
@@ -6293,13 +6293,13 @@
       "guaranteedCompensation": 443250,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3151,
+        "minutes": 3353,
         "goals": 1,
         "assists": 0,
         "xGoals": 1.7008,
         "xAssists": 1.3036,
         "keyPasses": 20,
-        "goalsAdded": 4.317500000000001
+        "goalsAdded": 4.2954
       },
       "previousSeason": {
         "season": 2025,
@@ -6378,13 +6378,13 @@
       "guaranteedCompensation": 430150,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1395,
+        "minutes": 1483,
         "goals": 7,
         "assists": 7,
-        "xGoals": 6.5607,
+        "xGoals": 6.6631,
         "xAssists": 4.4709,
         "keyPasses": 19,
-        "goalsAdded": 6.616
+        "goalsAdded": 6.7199
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -6413,13 +6413,13 @@
       "guaranteedCompensation": 847600,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3056,
+        "minutes": 3155,
         "goals": 13,
         "assists": 0,
-        "xGoals": 13.164,
+        "xGoals": 13.3179,
         "xAssists": 2.4943,
         "keyPasses": 33,
-        "goalsAdded": 8.6098
+        "goalsAdded": 8.6039
       },
       "previousSeason": {
         "season": 2025,
@@ -6486,7 +6486,7 @@
         "xGoals": 0.6213,
         "xAssists": 0.6714,
         "keyPasses": 9,
-        "goalsAdded": 1.4146
+        "goalsAdded": 1.4007
       },
       "previousSeason": {
         "season": 2025,
@@ -6523,7 +6523,7 @@
       "guaranteedCompensation": 684100,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2403,
+        "minutes": 2412,
         "goals": 2,
         "assists": 3,
         "xGoals": 2.2862,
@@ -7075,13 +7075,13 @@
       "guaranteedCompensation": 4952083,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3529,
-        "goals": 13,
-        "assists": 7,
-        "xGoals": 11.4965,
-        "xAssists": 7.6112,
-        "keyPasses": 99,
-        "goalsAdded": 10.999200000000002
+        "minutes": 3731,
+        "goals": 15,
+        "assists": 8,
+        "xGoals": 12.5544,
+        "xAssists": 8.2253,
+        "keyPasses": 104,
+        "goalsAdded": 11.5613
       },
       "previousSeason": {
         "season": 2025,
@@ -7290,13 +7290,13 @@
       "guaranteedCompensation": 614000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2271,
+        "minutes": 2370,
         "goals": 9,
-        "assists": 5,
-        "xGoals": 7.7669,
-        "xAssists": 6.0025,
-        "keyPasses": 41,
-        "goalsAdded": 8.5313
+        "assists": 6,
+        "xGoals": 7.9203,
+        "xAssists": 6.1969,
+        "keyPasses": 42,
+        "goalsAdded": 8.7486
       },
       "previousSeason": {
         "season": 2025,
@@ -7615,13 +7615,13 @@
       "guaranteedCompensation": 1414727,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1206,
+        "minutes": 1222,
         "goals": 3,
         "assists": 2,
         "xGoals": 3.9359,
         "xAssists": 2.7981,
         "keyPasses": 20,
-        "goalsAdded": 3.4524
+        "goalsAdded": 3.4885
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -7762,17 +7762,17 @@
           "shotsFaced": 156,
           "goalsConceded": 55,
           "saves": 95,
-          "xGoalsFaced": 54.9822,
-          "goalsMinusXGoalsFaced": 0.0178,
+          "xGoalsFaced": 55.3422,
+          "goalsMinusXGoalsFaced": -0.3422,
           "goalsAddedByAction": {
             "claiming": -0.2621,
-            "fielding": -0.0974,
-            "handling": -0.2747,
-            "passing": 1.9209,
-            "shotstopping": -0.0178,
+            "fielding": -0.0977,
+            "handling": -0.0809,
+            "passing": 1.9275,
+            "shotstopping": 0.3422,
             "sweeping": 0.5137
           },
-          "goalsAdded": 1.7826
+          "goalsAdded": 2.3427000000000002
         },
         "previousSeason": {
           "season": 2025,
@@ -7839,13 +7839,13 @@
       "guaranteedCompensation": 668500,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2965,
+        "minutes": 3167,
         "goals": 2,
-        "assists": 3,
-        "xGoals": 1.4908,
-        "xAssists": 1.8511,
-        "keyPasses": 21,
-        "goalsAdded": 4.3323
+        "assists": 4,
+        "xGoals": 1.531,
+        "xAssists": 2.1026,
+        "keyPasses": 23,
+        "goalsAdded": 4.626099999999999
       },
       "previousSeason": {
         "season": 2025,
@@ -7968,13 +7968,13 @@
       "guaranteedCompensation": 352000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2257,
+        "minutes": 2282,
         "goals": 1,
         "assists": 1,
         "xGoals": 0.629,
         "xAssists": 3.4155,
         "keyPasses": 20,
-        "goalsAdded": 3.3522999999999996
+        "goalsAdded": 3.4632
       },
       "previousSeason": {
         "season": 2025,
@@ -8241,10 +8241,10 @@
         "minutes": 2379,
         "goals": 3,
         "assists": 5,
-        "xGoals": 5.7707,
-        "xAssists": 3.8462,
+        "xGoals": 5.7708,
+        "xAssists": 3.7556,
         "keyPasses": 34,
-        "goalsAdded": 4.7596
+        "goalsAdded": 4.787599999999999
       },
       "previousSeason": {
         "season": 2025,
@@ -8456,13 +8456,13 @@
       "guaranteedCompensation": 657188,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2798,
+        "minutes": 2981,
         "goals": 1,
         "assists": 5,
-        "xGoals": 2.2885,
-        "xAssists": 4.9628,
-        "keyPasses": 45,
-        "goalsAdded": 3.4374
+        "xGoals": 2.3784,
+        "xAssists": 5.2326,
+        "keyPasses": 46,
+        "goalsAdded": 3.8247999999999998
       },
       "previousSeason": {
         "season": 2025,
@@ -8627,10 +8627,10 @@
         "minutes": 2617,
         "goals": 4,
         "assists": 12,
-        "xGoals": 4.4762,
-        "xAssists": 10.0308,
+        "xGoals": 4.4595,
+        "xAssists": 10.0339,
         "keyPasses": 84,
-        "goalsAdded": 5.2515
+        "goalsAdded": 5.2595
       },
       "previousSeason": {
         "season": 2025,
@@ -8980,13 +8980,13 @@
       "position": "ST",
       "currentSeason": {
         "season": 2026,
-        "minutes": 212,
+        "minutes": 258,
         "goals": 1,
         "assists": 0,
-        "xGoals": 1.7508,
+        "xGoals": 1.8344,
         "xAssists": 0.1947,
         "keyPasses": 1,
-        "goalsAdded": 1.2703
+        "goalsAdded": 1.2004
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -9081,7 +9081,7 @@
       "guaranteedCompensation": 792500,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2660,
+        "minutes": 2764,
         "goals": 0,
         "assists": 0,
         "xGoals": 0,
@@ -9100,20 +9100,20 @@
       "goalkeeperMetrics": {
         "currentSeason": {
           "season": 2026,
-          "shotsFaced": 107,
-          "goalsConceded": 27,
-          "saves": 77,
-          "xGoalsFaced": 32.816199999999995,
-          "goalsMinusXGoalsFaced": -5.8162,
+          "shotsFaced": 113,
+          "goalsConceded": 29,
+          "saves": 81,
+          "xGoalsFaced": 35.5976,
+          "goalsMinusXGoalsFaced": -6.5976,
           "goalsAddedByAction": {
-            "claiming": 0.09530000000000001,
-            "fielding": -0.2303,
-            "handling": -0.4656,
-            "passing": 1.7126000000000001,
-            "shotstopping": 5.8162,
-            "sweeping": 0.2575
+            "claiming": 0.10060000000000001,
+            "fielding": -0.2402,
+            "handling": -0.6552,
+            "passing": 1.7946,
+            "shotstopping": 6.5976,
+            "sweeping": 0.2557
           },
-          "goalsAdded": 7.185700000000001
+          "goalsAdded": 7.8530999999999995
         },
         "previousSeason": {
           "season": 2025,
@@ -9177,13 +9177,13 @@
       "guaranteedCompensation": 676350,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3006,
+        "minutes": 3208,
         "goals": 6,
         "assists": 3,
-        "xGoals": 2.1073,
-        "xAssists": 4.0306,
-        "keyPasses": 24,
-        "goalsAdded": 4.2802999999999995
+        "xGoals": 2.7977,
+        "xAssists": 4.0513,
+        "keyPasses": 25,
+        "goalsAdded": 4.7038
       },
       "previousSeason": {
         "season": 2025,
@@ -9218,13 +9218,13 @@
       "position": "AM",
       "currentSeason": {
         "season": 2026,
-        "minutes": 520,
+        "minutes": 584,
         "goals": 0,
         "assists": 2,
         "xGoals": 0.8254,
-        "xAssists": 1.668,
-        "keyPasses": 12,
-        "goalsAdded": 2.7212000000000005
+        "xAssists": 1.8597,
+        "keyPasses": 13,
+        "goalsAdded": 2.6207000000000003
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -9295,13 +9295,13 @@
       "guaranteedCompensation": 574000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3294,
+        "minutes": 3507,
         "goals": 5,
         "assists": 0,
         "xGoals": 3.5985,
         "xAssists": 1.5504,
         "keyPasses": 8,
-        "goalsAdded": 4.4352
+        "goalsAdded": 4.6168
       },
       "previousSeason": {
         "season": 2025,
@@ -9448,13 +9448,13 @@
       "guaranteedCompensation": 702500,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3144,
-        "goals": 4,
+        "minutes": 3230,
+        "goals": 5,
         "assists": 3,
-        "xGoals": 4.9623,
-        "xAssists": 2.2091,
-        "keyPasses": 26,
-        "goalsAdded": 5.6967
+        "xGoals": 5.1865,
+        "xAssists": 2.2848,
+        "keyPasses": 27,
+        "goalsAdded": 5.8728
       },
       "previousSeason": {
         "season": 2025,
@@ -9557,13 +9557,13 @@
       "guaranteedCompensation": 436806,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3314,
-        "goals": 1,
+        "minutes": 3516,
+        "goals": 2,
         "assists": 0,
-        "xGoals": 2.303,
+        "xGoals": 3.055,
         "xAssists": 1.1865,
         "keyPasses": 9,
-        "goalsAdded": 5.5639
+        "goalsAdded": 5.8436
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -9828,13 +9828,13 @@
       "guaranteedCompensation": 962375,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1671,
+        "minutes": 1691,
         "goals": 2,
         "assists": 0,
         "xGoals": 0.6997,
         "xAssists": 0.1506,
         "keyPasses": 4,
-        "goalsAdded": 2.2311
+        "goalsAdded": 2.2243000000000004
       },
       "previousSeason": {
         "season": 2025,
@@ -10004,9 +10004,9 @@
         "goals": 7,
         "assists": 10,
         "xGoals": 4.952,
-        "xAssists": 7.2854,
+        "xAssists": 7.2853,
         "keyPasses": 63,
-        "goalsAdded": 6.9885
+        "goalsAdded": 6.968400000000001
       },
       "previousSeason": {
         "season": 2025,
@@ -10046,10 +10046,10 @@
         "minutes": 649,
         "goals": 1,
         "assists": 0,
-        "xGoals": 0.3983,
+        "xGoals": 0.4059,
         "xAssists": 0.7652,
         "keyPasses": 6,
-        "goalsAdded": 0.9919
+        "goalsAdded": 0.9929
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -10278,13 +10278,13 @@
       "guaranteedCompensation": 756250,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1650,
+        "minutes": 1742,
         "goals": 2,
         "assists": 4,
         "xGoals": 1.162,
         "xAssists": 1.843,
         "keyPasses": 15,
-        "goalsAdded": 2.2693
+        "goalsAdded": 2.3548
       },
       "previousSeason": {
         "season": 2025,
@@ -10953,7 +10953,7 @@
         "xGoals": 0.0526,
         "xAssists": 0.9546,
         "keyPasses": 11,
-        "goalsAdded": 1.7847
+        "goalsAdded": 1.7838999999999998
       },
       "previousSeason": {
         "season": 2025,
@@ -11231,13 +11231,13 @@
       "guaranteedCompensation": 387944,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2057,
+        "minutes": 2132,
         "goals": 0,
         "assists": 2,
-        "xGoals": 2.4834,
+        "xGoals": 2.6585,
         "xAssists": 0.9142,
         "keyPasses": 11,
-        "goalsAdded": 3.1172
+        "goalsAdded": 3.2152000000000003
       },
       "previousSeason": {
         "season": 2025,
@@ -11326,7 +11326,7 @@
         "xGoals": 1.1842,
         "xAssists": 0.8201,
         "keyPasses": 8,
-        "goalsAdded": 2.9372
+        "goalsAdded": 2.9287
       },
       "previousSeason": {
         "season": 2025,
@@ -11568,13 +11568,13 @@
       "guaranteedCompensation": 800000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3115,
+        "minutes": 3296,
         "goals": 12,
-        "assists": 6,
-        "xGoals": 13.2475,
-        "xAssists": 3.8147,
-        "keyPasses": 23,
-        "goalsAdded": 8.4842
+        "assists": 7,
+        "xGoals": 13.5696,
+        "xAssists": 4.2365,
+        "keyPasses": 25,
+        "goalsAdded": 8.7705
       },
       "previousSeason": {
         "season": 2025,
@@ -11689,13 +11689,13 @@
       "guaranteedCompensation": 628000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 912,
+        "minutes": 950,
         "goals": 0,
         "assists": 0,
-        "xGoals": 0.3996,
+        "xGoals": 0.6095,
         "xAssists": 0.7874,
         "keyPasses": 9,
-        "goalsAdded": 1.0809
+        "goalsAdded": 1.2558
       },
       "previousSeason": {
         "season": 2025,
@@ -11732,13 +11732,13 @@
       "guaranteedCompensation": 921000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1408,
+        "minutes": 1478,
         "goals": 4,
         "assists": 1,
         "xGoals": 3.0945,
-        "xAssists": 0.7753,
-        "keyPasses": 11,
-        "goalsAdded": 1.9560000000000002
+        "xAssists": 0.8607,
+        "keyPasses": 12,
+        "goalsAdded": 1.9935999999999998
       },
       "previousSeason": {
         "season": 2025,
@@ -11887,13 +11887,13 @@
       "guaranteedCompensation": 695250,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2164,
+        "minutes": 2243,
         "goals": 0,
         "assists": 7,
-        "xGoals": 1.1328,
-        "xAssists": 3.6221,
-        "keyPasses": 33,
-        "goalsAdded": 4.952500000000001
+        "xGoals": 1.1584,
+        "xAssists": 3.9251,
+        "keyPasses": 35,
+        "goalsAdded": 5.2644
       },
       "previousSeason": {
         "season": 2025,
@@ -11973,13 +11973,13 @@
       "guaranteedCompensation": 2647635,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1857,
+        "minutes": 1894,
         "goals": 6,
         "assists": 0,
         "xGoals": 5.5762,
-        "xAssists": 0.8303,
-        "keyPasses": 12,
-        "goalsAdded": 3.3152999999999997
+        "xAssists": 0.8566,
+        "keyPasses": 13,
+        "goalsAdded": 3.505
       },
       "previousSeason": {
         "season": 2025,
@@ -12062,13 +12062,13 @@
       "guaranteedCompensation": 4939217,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3235,
+        "minutes": 3333,
         "goals": 20,
         "assists": 6,
-        "xGoals": 18.4544,
-        "xAssists": 9.0681,
-        "keyPasses": 57,
-        "goalsAdded": 12.7912
+        "xGoals": 18.6438,
+        "xAssists": 9.238,
+        "keyPasses": 58,
+        "goalsAdded": 13.051300000000001
       },
       "previousSeason": {
         "season": 2025,
@@ -12107,7 +12107,7 @@
       "guaranteedCompensation": 220250,
       "currentSeason": {
         "season": 2026,
-        "minutes": 526,
+        "minutes": 739,
         "goals": 0,
         "assists": 0,
         "xGoals": 0,
@@ -12126,20 +12126,20 @@
       "goalkeeperMetrics": {
         "currentSeason": {
           "season": 2026,
-          "shotsFaced": 35,
-          "goalsConceded": 7,
-          "saves": 27,
-          "xGoalsFaced": 8.8318,
-          "goalsMinusXGoalsFaced": -1.8318,
+          "shotsFaced": 47,
+          "goalsConceded": 12,
+          "saves": 34,
+          "xGoalsFaced": 13.5974,
+          "goalsMinusXGoalsFaced": -1.5974,
           "goalsAddedByAction": {
-            "claiming": 0.0626,
-            "fielding": -0.1418,
-            "handling": -0.1251,
-            "passing": 0.3769,
-            "shotstopping": 1.8318,
-            "sweeping": 0.1298
+            "claiming": 0.0892,
+            "fielding": -0.1156,
+            "handling": -0.2314,
+            "passing": 0.6013,
+            "shotstopping": 1.5974,
+            "sweeping": 0.1876
           },
-          "goalsAdded": 2.1342
+          "goalsAdded": 2.1285
         },
         "previousSeason": {
           "season": 2025,
@@ -12184,13 +12184,13 @@
       "guaranteedCompensation": 722500,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2775,
+        "minutes": 2873,
         "goals": 1,
         "assists": 0,
-        "xGoals": 1.9323,
+        "xGoals": 1.9332,
         "xAssists": 1.2627,
         "keyPasses": 14,
-        "goalsAdded": 4.5745000000000005
+        "goalsAdded": 4.8409
       },
       "previousSeason": {
         "season": 2025,
@@ -12290,13 +12290,13 @@
       "guaranteedCompensation": 1444250,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1925,
+        "minutes": 1983,
         "goals": 5,
-        "assists": 4,
+        "assists": 5,
         "xGoals": 3.7851,
-        "xAssists": 2.1748000000000003,
-        "keyPasses": 25,
-        "goalsAdded": 3.051
+        "xAssists": 2.4683,
+        "keyPasses": 27,
+        "goalsAdded": 3.2725999999999997
       },
       "previousSeason": {
         "season": 2025,
@@ -12341,7 +12341,7 @@
         "xGoals": 0.2055,
         "xAssists": 1.4232,
         "keyPasses": 20,
-        "goalsAdded": 1.341
+        "goalsAdded": 1.3431000000000002
       },
       "previousSeason": {
         "season": 2025,
@@ -12513,10 +12513,10 @@
         "minutes": 1349,
         "goals": 1,
         "assists": 3,
-        "xGoals": 4.5592,
+        "xGoals": 4.6041,
         "xAssists": 3.3539,
         "keyPasses": 21,
-        "goalsAdded": 4.9028
+        "goalsAdded": 4.9162
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -12900,13 +12900,13 @@
       "guaranteedCompensation": 1167750,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1704,
+        "minutes": 1792,
         "goals": 5,
-        "assists": 4,
-        "xGoals": 7.5206,
-        "xAssists": 3.6414,
-        "keyPasses": 23,
-        "goalsAdded": 5.548
+        "assists": 5,
+        "xGoals": 7.6298,
+        "xAssists": 4.1149,
+        "keyPasses": 24,
+        "goalsAdded": 5.7789
       },
       "previousSeason": {
         "season": 2025,
@@ -12951,7 +12951,7 @@
         "xGoals": 2.1757,
         "xAssists": 5.2817,
         "keyPasses": 36,
-        "goalsAdded": 5.1190999999999995
+        "goalsAdded": 5.1339
       },
       "previousSeason": {
         "season": 2025,
@@ -13109,10 +13109,10 @@
         "minutes": 573,
         "goals": 1,
         "assists": 2,
-        "xGoals": 0.6505,
+        "xGoals": 0.641,
         "xAssists": 0.6579,
         "keyPasses": 6,
-        "goalsAdded": 0.6261
+        "goalsAdded": 0.6134000000000001
       }
     },
     {
@@ -13515,13 +13515,13 @@
       "guaranteedCompensation": 308800,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3075,
+        "minutes": 3277,
         "goals": 0,
         "assists": 0,
         "xGoals": 1.7742,
         "xAssists": 0.3367,
         "keyPasses": 6,
-        "goalsAdded": 3.5879000000000003
+        "goalsAdded": 3.6997
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -13679,13 +13679,13 @@
       "guaranteedCompensation": 4736411,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3086,
+        "minutes": 3109,
         "goals": 16,
         "assists": 14,
-        "xGoals": 12.1157,
-        "xAssists": 12.5236,
-        "keyPasses": 92,
-        "goalsAdded": 10.767700000000001
+        "xGoals": 12.3214,
+        "xAssists": 12.5122,
+        "keyPasses": 93,
+        "goalsAdded": 10.9168
       },
       "previousSeason": {
         "season": 2025,
@@ -13945,13 +13945,13 @@
       "guaranteedCompensation": 743919,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1108,
+        "minutes": 1127,
         "goals": 1,
         "assists": 0,
         "xGoals": 0.6944,
         "xAssists": 0.1115,
         "keyPasses": 2,
-        "goalsAdded": 2.4360999999999997
+        "goalsAdded": 2.3657
       },
       "previousSeason": {
         "season": 2025,
@@ -14033,13 +14033,13 @@
       "guaranteedCompensation": 252500,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2226,
+        "minutes": 2297,
         "goals": 1,
         "assists": 0,
-        "xGoals": 1.3473,
+        "xGoals": 1.5072,
         "xAssists": 0.0957,
         "keyPasses": 2,
-        "goalsAdded": 2.2405
+        "goalsAdded": 2.4720000000000004
       },
       "previousSeason": {
         "season": 2025,
@@ -14212,7 +14212,7 @@
         "xGoals": 1.5508,
         "xAssists": 0.1823,
         "keyPasses": 4,
-        "goalsAdded": 6.7567
+        "goalsAdded": 6.772600000000001
       },
       "previousSeason": {
         "season": 2025,
@@ -14312,13 +14312,13 @@
       "guaranteedCompensation": 115605,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1604,
+        "minutes": 1685,
         "goals": 1,
         "assists": 0,
         "xGoals": 0.4715,
-        "xAssists": 0.4866,
-        "keyPasses": 4,
-        "goalsAdded": 1.1234
+        "xAssists": 0.518,
+        "keyPasses": 5,
+        "goalsAdded": 1.1347
       },
       "previousSeason": {
         "season": 2025,
@@ -14403,7 +14403,7 @@
         "xGoals": 2.5304,
         "xAssists": 7.2446,
         "keyPasses": 44,
-        "goalsAdded": 6.477500000000001
+        "goalsAdded": 6.5336
       },
       "previousSeason": {
         "season": 2025,
@@ -14588,7 +14588,7 @@
         "xGoals": 1.4643,
         "xAssists": 0.3011,
         "keyPasses": 1,
-        "goalsAdded": 0.8889
+        "goalsAdded": 0.9036
       },
       "previousSeason": {
         "season": 2025,
@@ -14845,13 +14845,13 @@
       "guaranteedCompensation": 142542,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1938,
+        "minutes": 1959,
         "goals": 1,
         "assists": 3,
-        "xGoals": 2.2066,
+        "xGoals": 2.2363,
         "xAssists": 3.3029,
         "keyPasses": 35,
-        "goalsAdded": 4.0390999999999995
+        "goalsAdded": 4.0914
       },
       "previousSeason": {
         "season": 2025,
@@ -15120,13 +15120,13 @@
       "position": "ST",
       "currentSeason": {
         "season": 2026,
-        "minutes": 810,
-        "goals": 8,
+        "minutes": 913,
+        "goals": 9,
         "assists": 2,
-        "xGoals": 5.4525,
+        "xGoals": 6.5808,
         "xAssists": 2.3837,
         "keyPasses": 8,
-        "goalsAdded": 4.213900000000001
+        "goalsAdded": 4.7778
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -15265,13 +15265,13 @@
       "guaranteedCompensation": 1925230,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3147,
+        "minutes": 3256,
         "goals": 16,
-        "assists": 8,
-        "xGoals": 8.0074,
-        "xAssists": 6.9001,
-        "keyPasses": 80,
-        "goalsAdded": 10.0125
+        "assists": 9,
+        "xGoals": 8.1935,
+        "xAssists": 7.6443,
+        "keyPasses": 85,
+        "goalsAdded": 10.295399999999999
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -15514,10 +15514,10 @@
         "minutes": 3321,
         "goals": 17,
         "assists": 6,
-        "xGoals": 16.1297,
-        "xAssists": 6.0012,
+        "xGoals": 16.1347,
+        "xAssists": 6.046,
         "keyPasses": 48,
-        "goalsAdded": 11.9939
+        "goalsAdded": 11.972199999999999
       },
       "previousSeason": {
         "season": 2025,
@@ -15622,13 +15622,13 @@
       "guaranteedCompensation": 1020000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1841,
+        "minutes": 1849,
         "goals": 1,
         "assists": 3,
         "xGoals": 0.7398,
         "xAssists": 1.0735,
         "keyPasses": 10,
-        "goalsAdded": 2.0473
+        "goalsAdded": 2.0538
       },
       "previousSeason": {
         "season": 2025,
@@ -15794,7 +15794,7 @@
         "xGoals": 1.9274,
         "xAssists": 0,
         "keyPasses": 0,
-        "goalsAdded": 5.7562999999999995
+        "goalsAdded": 5.6576
       },
       "previousSeason": {
         "season": 2025,
@@ -15863,13 +15863,13 @@
       "guaranteedCompensation": 740000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2404,
+        "minutes": 2508,
         "goals": 1,
         "assists": 3,
-        "xGoals": 1.3124,
-        "xAssists": 3.5577,
-        "keyPasses": 25,
-        "goalsAdded": 1.0361
+        "xGoals": 1.4223,
+        "xAssists": 3.6287,
+        "keyPasses": 26,
+        "goalsAdded": 1.1897000000000002
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -16054,7 +16054,7 @@
       "guaranteedCompensation": 800000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3125,
+        "minutes": 3223,
         "goals": 0,
         "assists": 0,
         "xGoals": 0,
@@ -16073,20 +16073,20 @@
       "goalkeeperMetrics": {
         "currentSeason": {
           "season": 2026,
-          "shotsFaced": 122,
-          "goalsConceded": 35,
-          "saves": 86,
-          "xGoalsFaced": 37.7471,
-          "goalsMinusXGoalsFaced": -2.7471,
+          "shotsFaced": 127,
+          "goalsConceded": 36,
+          "saves": 90,
+          "xGoalsFaced": 39.1132,
+          "goalsMinusXGoalsFaced": -3.1132,
           "goalsAddedByAction": {
-            "claiming": -0.4593,
-            "fielding": 0.0607,
-            "handling": -0.7518,
-            "passing": 1.3646,
-            "shotstopping": 2.7471,
+            "claiming": -0.4542,
+            "fielding": 0.0664,
+            "handling": -0.8169,
+            "passing": 1.4238,
+            "shotstopping": 3.1132,
             "sweeping": 0.2317
           },
-          "goalsAdded": 3.193
+          "goalsAdded": 3.564
         },
         "previousSeason": {
           "season": 2025,
@@ -16175,13 +16175,13 @@
       "guaranteedCompensation": 568750,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2132,
+        "minutes": 2213,
         "goals": 3,
         "assists": 0,
-        "xGoals": 2.2881,
+        "xGoals": 2.6484,
         "xAssists": 1.7995,
         "keyPasses": 26,
-        "goalsAdded": 2.9276
+        "goalsAdded": 3.0195000000000003
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -16523,13 +16523,13 @@
       "guaranteedCompensation": 576379,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1167,
+        "minutes": 1261,
         "goals": 2,
         "assists": 0,
         "xGoals": 1.728,
         "xAssists": 0.7208,
         "keyPasses": 11,
-        "goalsAdded": 1.4291
+        "goalsAdded": 1.4858999999999998
       },
       "previousSeason": {
         "season": 2025,
@@ -16599,13 +16599,13 @@
       "guaranteedCompensation": 781500,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2920,
+        "minutes": 3020,
         "goals": 16,
         "assists": 3,
-        "xGoals": 14.3242,
-        "xAssists": 3.1529,
+        "xGoals": 14.5881,
+        "xAssists": 3.2453,
         "keyPasses": 25,
-        "goalsAdded": 8.2095
+        "goalsAdded": 8.0525
       },
       "previousSeason": {
         "season": 2025,
@@ -16703,13 +16703,13 @@
       "guaranteedCompensation": 691684,
       "currentSeason": {
         "season": 2026,
-        "minutes": 540,
+        "minutes": 626,
         "goals": 0,
         "assists": 0,
         "xGoals": 0.0661,
         "xAssists": 0.1155,
         "keyPasses": 3,
-        "goalsAdded": 0.6233
+        "goalsAdded": 0.623
       },
       "previousSeason": {
         "season": 2025,
@@ -16747,13 +16747,13 @@
       "guaranteedCompensation": 575000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1602,
+        "minutes": 1768,
         "goals": 1,
         "assists": 2,
-        "xGoals": 0.8051,
-        "xAssists": 1.5888,
-        "keyPasses": 16,
-        "goalsAdded": 1.9629999999999999
+        "xGoals": 0.8349,
+        "xAssists": 2.1592,
+        "keyPasses": 17,
+        "goalsAdded": 1.9973
       },
       "previousSeason": {
         "season": 2025,
@@ -16834,13 +16834,13 @@
       "guaranteedCompensation": 665000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2461,
+        "minutes": 2529,
         "goals": 4,
         "assists": 5,
-        "xGoals": 2.994,
-        "xAssists": 3.6513,
-        "keyPasses": 30,
-        "goalsAdded": 2.9320000000000004
+        "xGoals": 3.0069,
+        "xAssists": 3.5442,
+        "keyPasses": 29,
+        "goalsAdded": 2.9325
       },
       "previousSeason": {
         "season": 2025,
@@ -17240,13 +17240,13 @@
       "position": "W",
       "currentSeason": {
         "season": 2026,
-        "minutes": 674,
-        "goals": 0,
+        "minutes": 849,
+        "goals": 2,
         "assists": 4,
-        "xGoals": 0.5651,
+        "xGoals": 0.9802,
         "xAssists": 3.0558,
         "keyPasses": 21,
-        "goalsAdded": 2.0267
+        "goalsAdded": 2.3192000000000004
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -17275,13 +17275,13 @@
       "guaranteedCompensation": 90287,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1330,
+        "minutes": 1429,
         "goals": 3,
         "assists": 0,
         "xGoals": 1.6985,
         "xAssists": 0.5105,
         "keyPasses": 6,
-        "goalsAdded": 2.1168
+        "goalsAdded": 2.109
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -17311,10 +17311,10 @@
         "minutes": 1003,
         "goals": 0,
         "assists": 0,
-        "xGoals": 0.3029,
+        "xGoals": 0.2378,
         "xAssists": 0.0286,
         "keyPasses": 1,
-        "goalsAdded": 1.3656000000000001
+        "goalsAdded": 1.3262
       },
       "previousSeason": {
         "season": 2025,
@@ -17648,13 +17648,13 @@
       "guaranteedCompensation": 1141087,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1006,
+        "minutes": 1014,
         "goals": 0,
         "assists": 2,
         "xGoals": 0.3776,
         "xAssists": 1.4868,
         "keyPasses": 10,
-        "goalsAdded": 1.4742
+        "goalsAdded": 1.5548000000000002
       },
       "previousSeason": {
         "season": 2025,
@@ -18081,7 +18081,7 @@
       "guaranteedCompensation": 530000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 598,
+        "minutes": 599,
         "goals": 2,
         "assists": 0,
         "xGoals": 2.3428,
@@ -18124,13 +18124,13 @@
       "guaranteedCompensation": 114987,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2293,
+        "minutes": 2466,
         "goals": 0,
         "assists": 3,
         "xGoals": 1.3599,
         "xAssists": 5.2083,
         "keyPasses": 20,
-        "goalsAdded": 4.0177
+        "goalsAdded": 4.0934
       },
       "previousSeason": {
         "season": 2025,
@@ -18189,17 +18189,17 @@
           "shotsFaced": 207,
           "goalsConceded": 66,
           "saves": 138,
-          "xGoalsFaced": 69.8614,
-          "goalsMinusXGoalsFaced": -3.8614,
+          "xGoalsFaced": 69.9792,
+          "goalsMinusXGoalsFaced": -3.9792,
           "goalsAddedByAction": {
-            "claiming": 0.1303,
+            "claiming": 0.1484,
             "fielding": 0.0049,
-            "handling": -0.23,
-            "passing": 1.841,
-            "shotstopping": 3.8614,
-            "sweeping": 0.5098
+            "handling": -0.2635,
+            "passing": 1.8245,
+            "shotstopping": 3.9792,
+            "sweeping": 0.5099
           },
-          "goalsAdded": 6.1174
+          "goalsAdded": 6.2034
         },
         "previousSeason": {
           "season": 2025,
@@ -18854,19 +18854,19 @@
       "teamId": "lgpMOvnQzy",
       "teamName": "Vancouver Whitecaps FC",
       "teamAbbreviation": "VAN",
-      "positionGroup": "FWD",
-      "position": "W",
+      "positionGroup": "MID",
+      "position": "DM",
       "baseSalary": 113400,
       "guaranteedCompensation": 113400,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1594,
+        "minutes": 1669,
         "goals": 1,
         "assists": 1,
         "xGoals": 2.9649,
-        "xAssists": 2.3484,
-        "keyPasses": 13,
-        "goalsAdded": 3.5040999999999998
+        "xAssists": 2.3699,
+        "keyPasses": 14,
+        "goalsAdded": 3.5159000000000002
       },
       "previousSeason": {
         "season": 2025,
@@ -19008,7 +19008,7 @@
         "xGoals": 1.3463,
         "xAssists": 0.4558,
         "keyPasses": 7,
-        "goalsAdded": 5.514799999999999
+        "goalsAdded": 5.5085
       },
       "previousSeason": {
         "season": 2025,
@@ -19046,13 +19046,13 @@
       "guaranteedCompensation": 791833,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1484,
+        "minutes": 1493,
         "goals": 4,
         "assists": 2,
         "xGoals": 3.991,
         "xAssists": 2.7047,
         "keyPasses": 26,
-        "goalsAdded": 3.0155000000000003
+        "goalsAdded": 3.0377
       },
       "previousSeason": {
         "season": 2025,
@@ -19264,13 +19264,13 @@
       "guaranteedCompensation": 359125,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1190,
+        "minutes": 1203,
         "goals": 1,
         "assists": 1,
-        "xGoals": 0.7006,
+        "xGoals": 0.7453,
         "xAssists": 0.4803,
         "keyPasses": 7,
-        "goalsAdded": 1.9104999999999999
+        "goalsAdded": 1.8779
       },
       "previousSeason": {
         "season": 2025,
@@ -19354,10 +19354,10 @@
         "minutes": 2945,
         "goals": 0,
         "assists": 4,
-        "xGoals": 0.4771,
+        "xGoals": 0.4764,
         "xAssists": 2.3848,
         "keyPasses": 18,
-        "goalsAdded": 4.8257
+        "goalsAdded": 4.8273
       },
       "previousSeason": {
         "season": 2025,
@@ -19607,13 +19607,13 @@
       "guaranteedCompensation": 442022,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2578,
+        "minutes": 2657,
         "goals": 5,
         "assists": 9,
         "xGoals": 5.0573,
-        "xAssists": 5.7554,
-        "keyPasses": 52,
-        "goalsAdded": 4.3208
+        "xAssists": 5.8801,
+        "keyPasses": 53,
+        "goalsAdded": 4.421799999999999
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -19748,7 +19748,7 @@
         "xGoals": 0.5892999999999999,
         "xAssists": 0.5283,
         "keyPasses": 8,
-        "goalsAdded": 4.7189000000000005
+        "goalsAdded": 4.7249
       },
       "previousSeason": {
         "season": 2025,
@@ -19789,7 +19789,7 @@
         "xGoals": 1.2627,
         "xAssists": 0.2159,
         "keyPasses": 4,
-        "goalsAdded": 0.5397000000000001
+        "goalsAdded": 0.5402
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -20130,10 +20130,10 @@
         "minutes": 2145,
         "goals": 6,
         "assists": 3,
-        "xGoals": 7.9869,
-        "xAssists": 4.8241,
+        "xGoals": 7.9903,
+        "xAssists": 4.9326,
         "keyPasses": 30,
-        "goalsAdded": 8.4261
+        "goalsAdded": 8.558300000000001
       },
       "previousSeason": {
         "season": 2025,
@@ -20172,7 +20172,7 @@
       "guaranteedCompensation": 809704,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3508,
+        "minutes": 3617,
         "goals": 0,
         "assists": 0,
         "xGoals": 0,
@@ -20191,20 +20191,20 @@
       "goalkeeperMetrics": {
         "currentSeason": {
           "season": 2026,
-          "shotsFaced": 134,
-          "goalsConceded": 40,
-          "saves": 91,
-          "xGoalsFaced": 40.8269,
-          "goalsMinusXGoalsFaced": -0.8269,
+          "shotsFaced": 140,
+          "goalsConceded": 43,
+          "saves": 94,
+          "xGoalsFaced": 42.6077,
+          "goalsMinusXGoalsFaced": 0.3923,
           "goalsAddedByAction": {
-            "claiming": 0.0894,
-            "fielding": -0.1796,
-            "handling": -0.5558,
-            "passing": 1.9686,
-            "shotstopping": 0.8269,
-            "sweeping": 0.1756
+            "claiming": 0.102,
+            "fielding": -0.186,
+            "handling": -0.5478,
+            "passing": 2.0743,
+            "shotstopping": -0.3923,
+            "sweeping": 0.1943
           },
-          "goalsAdded": 2.3251
+          "goalsAdded": 1.2445000000000004
         },
         "previousSeason": {
           "season": 2025,
@@ -20253,9 +20253,9 @@
         "goals": 0,
         "assists": 1,
         "xGoals": 0.1019,
-        "xAssists": 2.0172,
+        "xAssists": 2.0207,
         "keyPasses": 18,
-        "goalsAdded": 2.2157
+        "goalsAdded": 2.282
       },
       "previousSeason": {
         "season": 2025,
@@ -21245,13 +21245,13 @@
       "position": "CB",
       "currentSeason": {
         "season": 2026,
-        "minutes": 967,
+        "minutes": 1145,
         "goals": 1,
         "assists": 0,
         "xGoals": 0.5753,
         "xAssists": 0.0352,
         "keyPasses": 1,
-        "goalsAdded": 2.2171000000000003
+        "goalsAdded": 2.5747
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -21282,10 +21282,10 @@
         "minutes": 1678,
         "goals": 1,
         "assists": 0,
-        "xGoals": 0.7831,
+        "xGoals": 0.7826,
         "xAssists": 0.4716,
         "keyPasses": 11,
-        "goalsAdded": 2.617
+        "goalsAdded": 2.6433
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -21342,13 +21342,13 @@
       "position": "CM",
       "currentSeason": {
         "season": 2026,
-        "minutes": 152,
+        "minutes": 231,
         "goals": 0,
         "assists": 0,
-        "xGoals": 0,
-        "xAssists": 0.1078,
-        "keyPasses": 2,
-        "goalsAdded": -0.09650000000000003
+        "xGoals": 0.0143,
+        "xAssists": 0.1415,
+        "keyPasses": 4,
+        "goalsAdded": -0.0439984048
       }
     },
     {
@@ -21363,13 +21363,13 @@
       "guaranteedCompensation": 441375,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2909,
+        "minutes": 3008,
         "goals": 0,
         "assists": 2,
-        "xGoals": 1.1418,
-        "xAssists": 1.4419,
-        "keyPasses": 30,
-        "goalsAdded": 3.3979
+        "xGoals": 1.2449,
+        "xAssists": 1.4735,
+        "keyPasses": 31,
+        "goalsAdded": 3.6868
       },
       "previousSeason": {
         "season": 2025,
@@ -21702,13 +21702,13 @@
       "guaranteedCompensation": 149798,
       "currentSeason": {
         "season": 2026,
-        "minutes": 423,
+        "minutes": 455,
         "goals": 2,
         "assists": 1,
         "xGoals": 0.4549,
         "xAssists": 0.3703,
         "keyPasses": 5,
-        "goalsAdded": 0.44830000000000003
+        "goalsAdded": 0.4564
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -21888,13 +21888,13 @@
       "position": "CB",
       "currentSeason": {
         "season": 2026,
-        "minutes": 319,
+        "minutes": 395,
         "goals": 0,
         "assists": 0,
         "xGoals": 0,
         "xAssists": 0,
         "keyPasses": 0,
-        "goalsAdded": 0.5475
+        "goalsAdded": 0.3841
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -22411,13 +22411,13 @@
       "position": "FB",
       "currentSeason": {
         "season": 2026,
-        "minutes": 2168,
+        "minutes": 2267,
         "goals": 0,
         "assists": 4,
         "xGoals": 0.4214,
-        "xAssists": 5.3205,
-        "keyPasses": 56,
-        "goalsAdded": 2.969
+        "xAssists": 5.6243,
+        "keyPasses": 60,
+        "goalsAdded": 3.0229
       },
       "previousSeason": {
         "season": 2025,
@@ -22456,13 +22456,13 @@
       "guaranteedCompensation": 251900,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3002,
+        "minutes": 3084,
         "goals": 5,
         "assists": 2,
         "xGoals": 4.4522,
         "xAssists": 2.236,
         "keyPasses": 23,
-        "goalsAdded": 3.8386
+        "goalsAdded": 3.9864999999999995
       },
       "previousSeason": {
         "season": 2025,
@@ -22549,7 +22549,7 @@
         "xGoals": 0.6616,
         "xAssists": 0.125,
         "keyPasses": 3,
-        "goalsAdded": 4.129
+        "goalsAdded": 4.1285
       },
       "previousSeason": {
         "season": 2025,
@@ -22891,7 +22891,7 @@
         "xGoals": 5.6727,
         "xAssists": 1.0856,
         "keyPasses": 16,
-        "goalsAdded": 4.5015
+        "goalsAdded": 4.5024
       },
       "previousSeason": {
         "season": 2025,
@@ -23585,7 +23585,7 @@
       "guaranteedCompensation": 813750,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3671,
+        "minutes": 3771,
         "goals": 0,
         "assists": 0,
         "xGoals": 0,
@@ -23604,20 +23604,20 @@
       "goalkeeperMetrics": {
         "currentSeason": {
           "season": 2026,
-          "shotsFaced": 212,
-          "goalsConceded": 52,
-          "saves": 159,
-          "xGoalsFaced": 56.8143,
-          "goalsMinusXGoalsFaced": -4.8143,
+          "shotsFaced": 215,
+          "goalsConceded": 53,
+          "saves": 161,
+          "xGoalsFaced": 57.7358,
+          "goalsMinusXGoalsFaced": -4.7358,
           "goalsAddedByAction": {
-            "claiming": -0.1294,
-            "fielding": -0.1876,
-            "handling": -0.4825,
-            "passing": 2.5985,
-            "shotstopping": 4.8143,
-            "sweeping": -0.2771
+            "claiming": -0.1271,
+            "fielding": -0.1835,
+            "handling": -0.3856,
+            "passing": 2.6488,
+            "shotstopping": 4.7358,
+            "sweeping": -0.3766
           },
-          "goalsAdded": 6.3362
+          "goalsAdded": 6.3118
         },
         "previousSeason": {
           "season": 2025,
@@ -23666,10 +23666,10 @@
         "minutes": 3395,
         "goals": 12,
         "assists": 6,
-        "xGoals": 9.8837,
-        "xAssists": 7.923,
+        "xGoals": 9.7927,
+        "xAssists": 7.857,
         "keyPasses": 64,
-        "goalsAdded": 11.341800000000001
+        "goalsAdded": 11.3204
       },
       "previousSeason": {
         "season": 2025,
@@ -23928,13 +23928,13 @@
       "guaranteedCompensation": 118400,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2069,
+        "minutes": 2148,
         "goals": 1,
         "assists": 1,
         "xGoals": 0.8476,
-        "xAssists": 0.5209,
-        "keyPasses": 4,
-        "goalsAdded": 2.6411
+        "xAssists": 0.5336,
+        "keyPasses": 5,
+        "goalsAdded": 3.0397
       },
       "previousSeason": {
         "season": 2025,
@@ -24025,13 +24025,13 @@
       "guaranteedCompensation": 3810000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3159,
-        "goals": 17,
+        "minutes": 3259,
+        "goals": 18,
         "assists": 2,
-        "xGoals": 18.734,
+        "xGoals": 19.1073,
         "xAssists": 2.6293,
         "keyPasses": 30,
-        "goalsAdded": 10.3743
+        "goalsAdded": 10.5833
       },
       "previousSeason": {
         "season": 2025,
@@ -24223,13 +24223,13 @@
       "guaranteedCompensation": 574250,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3160,
+        "minutes": 3175,
         "goals": 3,
         "assists": 4,
-        "xGoals": 1.9038,
-        "xAssists": 2.7468,
-        "keyPasses": 35,
-        "goalsAdded": 2.7142
+        "xGoals": 1.9114,
+        "xAssists": 2.8452,
+        "keyPasses": 36,
+        "goalsAdded": 2.6816000000000004
       },
       "previousSeason": {
         "season": 2025,
@@ -24354,13 +24354,13 @@
       "position": "W",
       "currentSeason": {
         "season": 2026,
-        "minutes": 636,
+        "minutes": 702,
         "goals": 3,
         "assists": 0,
-        "xGoals": 1.0266,
-        "xAssists": 1.7567,
+        "xGoals": 1.0767,
+        "xAssists": 1.6694,
         "keyPasses": 15,
-        "goalsAdded": 1.1929999999999998
+        "goalsAdded": 1.3315000000000001
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -24576,13 +24576,13 @@
       "guaranteedCompensation": 2648500,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1768,
+        "minutes": 1843,
         "goals": 11,
-        "assists": 4,
-        "xGoals": 8.4697,
-        "xAssists": 3.1386,
-        "keyPasses": 19,
-        "goalsAdded": 5.2095
+        "assists": 5,
+        "xGoals": 8.5582,
+        "xAssists": 3.3814,
+        "keyPasses": 21,
+        "goalsAdded": 5.4384
       },
       "previousSeason": {
         "season": 2025,
@@ -24697,13 +24697,13 @@
       "guaranteedCompensation": 417000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1654,
+        "minutes": 1694,
         "goals": 10,
         "assists": 5,
-        "xGoals": 7.6393,
-        "xAssists": 5.1163,
-        "keyPasses": 22,
-        "goalsAdded": 5.7379999999999995
+        "xGoals": 7.7627,
+        "xAssists": 5.1997,
+        "keyPasses": 23,
+        "goalsAdded": 6.0146999999999995
       },
       "previousSeason": {
         "season": 2025,
@@ -25047,7 +25047,7 @@
         "xGoals": 3.136,
         "xAssists": 2.2526,
         "keyPasses": 18,
-        "goalsAdded": 3.2496
+        "goalsAdded": 3.2454
       },
       "previousSeason": {
         "season": 2025,
@@ -25228,13 +25228,13 @@
       "guaranteedCompensation": 1416921,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2376,
-        "goals": 2,
+        "minutes": 2485,
+        "goals": 3,
         "assists": 0,
-        "xGoals": 1.8702,
+        "xGoals": 1.956,
         "xAssists": 0.3551,
         "keyPasses": 5,
-        "goalsAdded": 5.1044
+        "goalsAdded": 5.3139
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -25784,13 +25784,13 @@
       "guaranteedCompensation": 219306,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1887,
+        "minutes": 2089,
         "goals": 3,
-        "assists": 1,
-        "xGoals": 0.9825,
-        "xAssists": 1.3403,
-        "keyPasses": 8,
-        "goalsAdded": 1.8339999999999999
+        "assists": 2,
+        "xGoals": 1.4468,
+        "xAssists": 1.4876,
+        "keyPasses": 9,
+        "goalsAdded": 2.2417
       },
       "previousSeason": {
         "season": 2025,
@@ -25897,7 +25897,7 @@
         "xGoals": 1.7672,
         "xAssists": 0.3411,
         "keyPasses": 4,
-        "goalsAdded": 1.0363
+        "goalsAdded": 1.0359
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -26166,13 +26166,13 @@
       "guaranteedCompensation": 747500,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2959,
+        "minutes": 3061,
         "goals": 2,
         "assists": 2,
-        "xGoals": 1.7503,
+        "xGoals": 1.7789,
         "xAssists": 1.1287,
         "keyPasses": 12,
-        "goalsAdded": 3.6644
+        "goalsAdded": 3.8101
       },
       "previousSeason": {
         "season": 2025,
@@ -26275,13 +26275,13 @@
       "guaranteedCompensation": 916250,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2778,
+        "minutes": 2805,
         "goals": 1,
         "assists": 1,
         "xGoals": 0.5304,
         "xAssists": 0.8675,
         "keyPasses": 9,
-        "goalsAdded": 5.3908000000000005
+        "goalsAdded": 5.4366
       },
       "previousSeason": {
         "season": 2025,
@@ -26459,13 +26459,13 @@
       "position": "FB",
       "currentSeason": {
         "season": 2026,
-        "minutes": 122,
+        "minutes": 150,
         "goals": 0,
         "assists": 0,
         "xGoals": 0.147,
         "xAssists": 0.0555,
         "keyPasses": 2,
-        "goalsAdded": 0.2741
+        "goalsAdded": 0.3255
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -26740,10 +26740,10 @@
         "minutes": 2965,
         "goals": 14,
         "assists": 5,
-        "xGoals": 8.3949,
+        "xGoals": 8.3372,
         "xAssists": 7.5712,
         "keyPasses": 60,
-        "goalsAdded": 8.9682
+        "goalsAdded": 8.919799999999999
       },
       "previousSeason": {
         "season": 2025,
@@ -27194,13 +27194,13 @@
       "guaranteedCompensation": 2521048,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3424,
+        "minutes": 3533,
         "goals": 9,
         "assists": 3,
-        "xGoals": 11.0759,
-        "xAssists": 4.2962,
-        "keyPasses": 36,
-        "goalsAdded": 7.277099999999999
+        "xGoals": 11.0825,
+        "xAssists": 4.343,
+        "keyPasses": 37,
+        "goalsAdded": 7.3621
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -27312,18 +27312,18 @@
       "teamName": "Los Angeles FC",
       "teamAbbreviation": "LAFC",
       "positionGroup": "MID",
-      "position": "DM",
+      "position": "CM",
       "baseSalary": 725000,
       "guaranteedCompensation": 725000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2458,
+        "minutes": 2540,
         "goals": 2,
         "assists": 3,
-        "xGoals": 1.6744,
-        "xAssists": 2.6814,
+        "xGoals": 1.7049,
+        "xAssists": 2.6811,
         "keyPasses": 31,
-        "goalsAdded": 4.7402999999999995
+        "goalsAdded": 4.9582
       },
       "previousSeason": {
         "season": 2025,
@@ -27360,13 +27360,13 @@
       "guaranteedCompensation": 1193625,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2991,
+        "minutes": 3001,
         "goals": 5,
         "assists": 2,
         "xGoals": 4.7321,
         "xAssists": 1.4261,
         "keyPasses": 10,
-        "goalsAdded": 6.1408
+        "goalsAdded": 6.1827000000000005
       },
       "previousSeason": {
         "season": 2025,
@@ -27514,13 +27514,13 @@
       "guaranteedCompensation": 733333,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2460,
+        "minutes": 2564,
         "goals": 2,
         "assists": 1,
-        "xGoals": 1.2774,
+        "xGoals": 1.2778,
         "xAssists": 1.5673,
         "keyPasses": 11,
-        "goalsAdded": 3.7431
+        "goalsAdded": 3.6615
       },
       "previousSeason": {
         "season": 2025,
@@ -27557,7 +27557,7 @@
       "guaranteedCompensation": 1942886.4,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3647,
+        "minutes": 3849,
         "goals": 0,
         "assists": 0,
         "xGoals": 0,
@@ -27576,20 +27576,20 @@
       "goalkeeperMetrics": {
         "currentSeason": {
           "season": 2026,
-          "shotsFaced": 201,
-          "goalsConceded": 46,
-          "saves": 149,
-          "xGoalsFaced": 63.8835,
-          "goalsMinusXGoalsFaced": -17.8835,
+          "shotsFaced": 209,
+          "goalsConceded": 48,
+          "saves": 155,
+          "xGoalsFaced": 66.8798,
+          "goalsMinusXGoalsFaced": -18.8798,
           "goalsAddedByAction": {
-            "claiming": 0.027,
-            "fielding": -0.294,
-            "handling": -0.0561,
-            "passing": 2.3291,
-            "shotstopping": 17.8835,
-            "sweeping": 0.4336
+            "claiming": 0.031,
+            "fielding": -0.2937,
+            "handling": -0.0134,
+            "passing": 2.4305,
+            "shotstopping": 18.8798,
+            "sweeping": 0.5108
           },
-          "goalsAdded": 20.3231
+          "goalsAdded": 21.544999999999998
         },
         "previousSeason": {
           "season": 2025,
@@ -27675,7 +27675,7 @@
         "xGoals": 0.717,
         "xAssists": 1.035,
         "keyPasses": 11,
-        "goalsAdded": 2.61
+        "goalsAdded": 2.6626000000000003
       },
       "previousSeason": {
         "season": 2025,
@@ -28527,7 +28527,7 @@
         "xGoals": 1.0966,
         "xAssists": 0.0249,
         "keyPasses": 1,
-        "goalsAdded": 5.2742
+        "goalsAdded": 5.273
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -28604,7 +28604,7 @@
         "xGoals": 1.0698,
         "xAssists": 0.6042,
         "keyPasses": 6,
-        "goalsAdded": 1.4649
+        "goalsAdded": 1.4409999999999998
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -29224,13 +29224,13 @@
       "guaranteedCompensation": 628194,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3005,
+        "minutes": 3104,
         "goals": 20,
         "assists": 2,
-        "xGoals": 23.3051,
-        "xAssists": 4.8797,
-        "keyPasses": 56,
-        "goalsAdded": 11.1433
+        "xGoals": 23.6207,
+        "xAssists": 4.9882,
+        "keyPasses": 57,
+        "goalsAdded": 11.391200000000001
       },
       "previousSeason": {
         "season": 2025,
@@ -29268,13 +29268,13 @@
       "guaranteedCompensation": 3950000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2051,
+        "minutes": 2151,
         "goals": 0,
         "assists": 0,
-        "xGoals": 0.8273,
+        "xGoals": 0.84,
         "xAssists": 0.4111,
         "keyPasses": 7,
-        "goalsAdded": 4.1298
+        "goalsAdded": 4.2281
       },
       "previousSeason": {
         "season": 2025,
@@ -29389,13 +29389,13 @@
       "guaranteedCompensation": 530000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1891,
+        "minutes": 1994,
         "goals": 2,
         "assists": 5,
-        "xGoals": 0.9092,
-        "xAssists": 2.9025,
-        "keyPasses": 25,
-        "goalsAdded": 1.2824
+        "xGoals": 1.0944,
+        "xAssists": 3.114,
+        "keyPasses": 28,
+        "goalsAdded": 1.2559053346
       },
       "previousSeason": {
         "season": 2025,
@@ -29640,13 +29640,13 @@
       "guaranteedCompensation": 262080,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2630,
+        "minutes": 2730,
         "goals": 2,
-        "assists": 0,
-        "xGoals": 3.6074,
-        "xAssists": 0.7137,
-        "keyPasses": 6,
-        "goalsAdded": 5.8602
+        "assists": 1,
+        "xGoals": 3.5923,
+        "xAssists": 1.3359,
+        "keyPasses": 7,
+        "goalsAdded": 6.2684999999999995
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -29818,13 +29818,13 @@
       "guaranteedCompensation": 498750,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2852,
+        "minutes": 2944,
         "goals": 0,
         "assists": 0,
         "xGoals": 0.307,
         "xAssists": 1.0951,
         "keyPasses": 15,
-        "goalsAdded": 2.9283
+        "goalsAdded": 3.0102
       },
       "previousSeason": {
         "season": 2025,
@@ -29862,13 +29862,13 @@
       "guaranteedCompensation": 421300,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3656,
+        "minutes": 3755,
         "goals": 1,
         "assists": 2,
         "xGoals": 2.4463,
-        "xAssists": 1.1664,
-        "keyPasses": 9,
-        "goalsAdded": 6.050800000000001
+        "xAssists": 1.2895,
+        "keyPasses": 10,
+        "goalsAdded": 6.1378
       },
       "previousSeason": {
         "season": 2025,
@@ -30086,13 +30086,13 @@
       "guaranteedCompensation": 129798,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1994,
+        "minutes": 2093,
         "goals": 5,
         "assists": 0,
-        "xGoals": 3.3749,
-        "xAssists": 0.2877,
-        "keyPasses": 3,
-        "goalsAdded": 4.4787
+        "xGoals": 3.6135,
+        "xAssists": 0.4731,
+        "keyPasses": 4,
+        "goalsAdded": 4.6854
       },
       "previousSeason": {
         "season": 2025,
@@ -30306,13 +30306,13 @@
       "guaranteedCompensation": 202778,
       "currentSeason": {
         "season": 2026,
-        "minutes": 245,
+        "minutes": 284,
         "goals": 0,
         "assists": 1,
-        "xGoals": 0.997,
+        "xGoals": 1.1592,
         "xAssists": 0.7506,
         "keyPasses": 2,
-        "goalsAdded": 0.8423
+        "goalsAdded": 1.0959
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -30373,13 +30373,13 @@
       "guaranteedCompensation": 115304,
       "currentSeason": {
         "season": 2026,
-        "minutes": 935,
+        "minutes": 977,
         "goals": 1,
         "assists": 2,
         "xGoals": 1.4569,
         "xAssists": 1.4186,
         "keyPasses": 14,
-        "goalsAdded": 2.0578000000000003
+        "goalsAdded": 2.1045
       },
       "previousSeason": {
         "season": 2025,
@@ -30937,13 +30937,13 @@
       "guaranteedCompensation": 755214,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2058,
+        "minutes": 2257,
         "goals": 3,
         "assists": 11,
-        "xGoals": 5.6182,
-        "xAssists": 6.1344,
-        "keyPasses": 57,
-        "goalsAdded": 4.8584
+        "xGoals": 5.6821,
+        "xAssists": 6.2189,
+        "keyPasses": 58,
+        "goalsAdded": 5.2337
       },
       "previousSeason": {
         "season": 2025,
@@ -31399,13 +31399,13 @@
       "guaranteedCompensation": 218642,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2342,
+        "minutes": 2446,
         "goals": 1,
         "assists": 1,
-        "xGoals": 0.957,
+        "xGoals": 1.0583,
         "xAssists": 0.5282,
         "keyPasses": 7,
-        "goalsAdded": 3.3023
+        "goalsAdded": 3.561
       },
       "previousSeason": {
         "season": 2025,
@@ -31662,13 +31662,13 @@
       "guaranteedCompensation": 1849724,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2051,
+        "minutes": 2151,
         "goals": 0,
         "assists": 1,
         "xGoals": 0.637,
-        "xAssists": 0.4373,
-        "keyPasses": 10,
-        "goalsAdded": 2.2179
+        "xAssists": 0.4515,
+        "keyPasses": 11,
+        "goalsAdded": 2.3735999999999997
       },
       "previousSeason": {
         "season": 2025,
@@ -32070,10 +32070,10 @@
         "minutes": 400,
         "goals": 0,
         "assists": 0,
-        "xGoals": 1.0261,
+        "xGoals": 0.9601,
         "xAssists": 0.0939,
         "keyPasses": 1,
-        "goalsAdded": 1.0899
+        "goalsAdded": 1.0748
       },
       "previousSeason": {
         "season": 2025,
@@ -32259,13 +32259,13 @@
       "guaranteedCompensation": 643982,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3065,
+        "minutes": 3134,
         "goals": 2,
         "assists": 2,
         "xGoals": 2.2845,
         "xAssists": 0.483,
         "keyPasses": 4,
-        "goalsAdded": 3.7904
+        "goalsAdded": 3.6566
       },
       "previousSeason": {
         "season": 2025,
@@ -32458,13 +32458,13 @@
       "guaranteedCompensation": 350000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2890,
-        "goals": 8,
-        "assists": 1,
-        "xGoals": 7.5471,
-        "xAssists": 5.4232,
-        "keyPasses": 36,
-        "goalsAdded": 7.736700000000001
+        "minutes": 3103,
+        "goals": 9,
+        "assists": 2,
+        "xGoals": 7.5663,
+        "xAssists": 5.8874,
+        "keyPasses": 38,
+        "goalsAdded": 7.6137
       },
       "previousSeason": {
         "season": 2025,
@@ -32920,7 +32920,7 @@
       "guaranteedCompensation": 1032083,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3688,
+        "minutes": 3791,
         "goals": 0,
         "assists": 0,
         "xGoals": 0,
@@ -32939,20 +32939,20 @@
       "goalkeeperMetrics": {
         "currentSeason": {
           "season": 2026,
-          "shotsFaced": 170,
-          "goalsConceded": 52,
+          "shotsFaced": 172,
+          "goalsConceded": 54,
           "saves": 113,
-          "xGoalsFaced": 55.1751,
-          "goalsMinusXGoalsFaced": -3.1751,
+          "xGoalsFaced": 56.9902,
+          "goalsMinusXGoalsFaced": -2.9902,
           "goalsAddedByAction": {
             "claiming": 0.0652,
-            "fielding": -0.1743,
+            "fielding": -0.1777,
             "handling": -0.3714,
-            "passing": 1.7918,
-            "shotstopping": 3.1751,
-            "sweeping": 0.032
+            "passing": 1.8089,
+            "shotstopping": 2.9902,
+            "sweeping": 0.0186
           },
-          "goalsAdded": 4.5184
+          "goalsAdded": 4.3338
         },
         "previousSeason": {
           "season": 2025,
@@ -33024,9 +33024,9 @@
         "goals": 1,
         "assists": 3,
         "xGoals": 1.3444,
-        "xAssists": 2.7667,
+        "xAssists": 2.7319,
         "keyPasses": 17,
-        "goalsAdded": 2.9462
+        "goalsAdded": 2.9435
       },
       "previousSeason": {
         "season": 2025,
@@ -33152,13 +33152,13 @@
       "guaranteedCompensation": 382500,
       "currentSeason": {
         "season": 2026,
-        "minutes": 829,
+        "minutes": 847,
         "goals": 1,
         "assists": 5,
-        "xGoals": 1.148,
+        "xGoals": 1.1743,
         "xAssists": 3.6267,
         "keyPasses": 17,
-        "goalsAdded": 1.5303999999999998
+        "goalsAdded": 1.5346000000000002
       },
       "previousSeason": {
         "season": 2025,
@@ -33270,13 +33270,13 @@
       "guaranteedCompensation": 548774,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3149,
+        "minutes": 3240,
         "goals": 6,
         "assists": 5,
-        "xGoals": 2.6835,
-        "xAssists": 3.1423,
-        "keyPasses": 28,
-        "goalsAdded": 4.438400000000001
+        "xGoals": 2.6126,
+        "xAssists": 3.364,
+        "keyPasses": 30,
+        "goalsAdded": 4.5384
       },
       "previousSeason": {
         "season": 2025,
@@ -33662,13 +33662,13 @@
       "guaranteedCompensation": 3015563,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3503,
-        "goals": 14,
+        "minutes": 3603,
+        "goals": 15,
         "assists": 11,
-        "xGoals": 9.397,
-        "xAssists": 10.296,
-        "keyPasses": 72,
-        "goalsAdded": 7.0586
+        "xGoals": 9.6941,
+        "xAssists": 10.3994,
+        "keyPasses": 73,
+        "goalsAdded": 7.498200000000001
       },
       "previousSeason": {
         "season": 2025,
@@ -33707,13 +33707,13 @@
       "guaranteedCompensation": 2880000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2723,
+        "minutes": 2827,
         "goals": 23,
         "assists": 5,
-        "xGoals": 24.1072,
-        "xAssists": 4.8247,
-        "keyPasses": 34,
-        "goalsAdded": 11.458200000000001
+        "xGoals": 24.4235,
+        "xAssists": 4.8925,
+        "keyPasses": 35,
+        "goalsAdded": 11.5642
       },
       "previousSeason": {
         "season": 2025,
@@ -33839,13 +33839,13 @@
       "guaranteedCompensation": 115400,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2613,
+        "minutes": 2815,
         "goals": 8,
         "assists": 6,
-        "xGoals": 8.7237,
+        "xGoals": 10.1785,
         "xAssists": 5.5207,
         "keyPasses": 27,
-        "goalsAdded": 9.1651
+        "goalsAdded": 9.6862
       },
       "previousSeason": {
         "season": 2025,
@@ -33929,10 +33929,10 @@
         "minutes": 3039,
         "goals": 7,
         "assists": 9,
-        "xGoals": 12.9917,
-        "xAssists": 9.1721,
+        "xGoals": 13.1002,
+        "xAssists": 9.1193,
         "keyPasses": 74,
-        "goalsAdded": 10.654
+        "goalsAdded": 10.706800000000001
       },
       "previousSeason": {
         "season": 2025,
@@ -34005,13 +34005,13 @@
       "guaranteedCompensation": 299375,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2714,
-        "goals": 17,
+        "minutes": 2907,
+        "goals": 20,
         "assists": 3,
-        "xGoals": 15.7306,
-        "xAssists": 2.2259,
-        "keyPasses": 14,
-        "goalsAdded": 11.692900000000002
+        "xGoals": 17.1902,
+        "xAssists": 2.395,
+        "keyPasses": 15,
+        "goalsAdded": 12.3307
       },
       "previousSeason": {
         "season": 2025,
@@ -34188,13 +34188,13 @@
       "guaranteedCompensation": 568000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1214,
+        "minutes": 1245,
         "goals": 2,
         "assists": 4,
         "xGoals": 4.6903,
-        "xAssists": 4.5772,
+        "xAssists": 4.7058,
         "keyPasses": 28,
-        "goalsAdded": 4.5476
+        "goalsAdded": 4.6132
       },
       "previousSeason": {
         "season": 2025,
@@ -34371,13 +34371,13 @@
       "guaranteedCompensation": 1449600,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3415,
+        "minutes": 3571,
         "goals": 19,
         "assists": 6,
-        "xGoals": 22.003,
-        "xAssists": 3.5785,
-        "keyPasses": 34,
-        "goalsAdded": 10.9513
+        "xGoals": 22.3405,
+        "xAssists": 3.5758,
+        "keyPasses": 35,
+        "goalsAdded": 11.3542
       },
       "previousSeason": {
         "season": 2025,
@@ -34422,7 +34422,7 @@
         "xGoals": 1.0198,
         "xAssists": 1.6638,
         "keyPasses": 16,
-        "goalsAdded": 1.0951
+        "goalsAdded": 1.086
       },
       "previousSeason": {
         "season": 2025,
@@ -34503,13 +34503,13 @@
       "guaranteedCompensation": 189167,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1382,
+        "minutes": 1476,
         "goals": 1,
         "assists": 1,
         "xGoals": 0.8504,
         "xAssists": 2.1455,
         "keyPasses": 9,
-        "goalsAdded": 3.2058999999999997
+        "goalsAdded": 3.2297
       },
       "previousSeason": {
         "season": 2025,
@@ -34547,13 +34547,13 @@
       "guaranteedCompensation": 575000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2549,
+        "minutes": 2628,
         "goals": 0,
         "assists": 3,
-        "xGoals": 1.0484,
+        "xGoals": 1.0485,
         "xAssists": 1.2443,
         "keyPasses": 12,
-        "goalsAdded": 3.1557
+        "goalsAdded": 3.2359999999999998
       },
       "previousSeason": {
         "season": 2025,
@@ -34612,13 +34612,13 @@
       "guaranteedCompensation": 302083,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1558,
+        "minutes": 1622,
         "goals": 2,
         "assists": 3,
-        "xGoals": 1.7313,
-        "xAssists": 2.1277,
+        "xGoals": 1.7504,
+        "xAssists": 2.1197,
         "keyPasses": 15,
-        "goalsAdded": 2.9354
+        "goalsAdded": 2.9173999999999998
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -34848,10 +34848,10 @@
         "minutes": 2089,
         "goals": 2,
         "assists": 2,
-        "xGoals": 1.7796,
-        "xAssists": 2.1859,
+        "xGoals": 1.8571,
+        "xAssists": 2.1209,
         "keyPasses": 14,
-        "goalsAdded": 2.5551
+        "goalsAdded": 2.5356
       },
       "previousSeason": {
         "season": 2025,
@@ -34933,13 +34933,13 @@
       "guaranteedCompensation": 88025,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3190,
+        "minutes": 3403,
         "goals": 4,
         "assists": 0,
-        "xGoals": 2.822,
-        "xAssists": 0.1228,
-        "keyPasses": 3,
-        "goalsAdded": 4.2387
+        "xGoals": 2.9079,
+        "xAssists": 0.2001,
+        "keyPasses": 4,
+        "goalsAdded": 4.651
       },
       "previousSeason": {
         "season": 2025,
@@ -35274,9 +35274,9 @@
         "goals": 10,
         "assists": 3,
         "xGoals": 10.4895,
-        "xAssists": 1.6031,
+        "xAssists": 1.603,
         "keyPasses": 14,
-        "goalsAdded": 5.4137
+        "goalsAdded": 5.4727
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -35440,7 +35440,7 @@
         "xGoals": 4.9547,
         "xAssists": 2.169,
         "keyPasses": 24,
-        "goalsAdded": 3.3857
+        "goalsAdded": 3.3848000000000003
       },
       "previousSeason": {
         "season": 2025,
@@ -35555,13 +35555,13 @@
       "guaranteedCompensation": 251667,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1111,
-        "goals": 4,
+        "minutes": 1136,
+        "goals": 5,
         "assists": 2,
-        "xGoals": 3.0008,
+        "xGoals": 3.6601,
         "xAssists": 2.0485,
         "keyPasses": 7,
-        "goalsAdded": 3.9119
+        "goalsAdded": 4.166499999999999
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -35678,7 +35678,7 @@
       "guaranteedCompensation": 2750000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3041,
+        "minutes": 3243,
         "goals": 0,
         "assists": 0,
         "xGoals": 0,
@@ -35697,20 +35697,20 @@
       "goalkeeperMetrics": {
         "currentSeason": {
           "season": 2026,
-          "shotsFaced": 127,
+          "shotsFaced": 131,
           "goalsConceded": 45,
-          "saves": 80,
-          "xGoalsFaced": 38.8806,
-          "goalsMinusXGoalsFaced": 6.1194,
+          "saves": 84,
+          "xGoalsFaced": 39.2964,
+          "goalsMinusXGoalsFaced": 5.7036,
           "goalsAddedByAction": {
             "claiming": 0.1352,
-            "fielding": -0.0824,
-            "handling": -0.7777,
-            "passing": 1.9109,
-            "shotstopping": -6.1194,
-            "sweeping": -0.1128
+            "fielding": -0.0842,
+            "handling": -0.7983,
+            "passing": 2.0077,
+            "shotstopping": -5.7036,
+            "sweeping": -0.1101
           },
-          "goalsAdded": -5.0462
+          "goalsAdded": -4.5533
         },
         "previousSeason": {
           "season": 2025,
@@ -35757,7 +35757,7 @@
       "guaranteedCompensation": 574000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3389,
+        "minutes": 3489,
         "goals": 0,
         "assists": 0,
         "xGoals": 0,
@@ -35776,20 +35776,20 @@
       "goalkeeperMetrics": {
         "currentSeason": {
           "season": 2026,
-          "shotsFaced": 174,
-          "goalsConceded": 63,
+          "shotsFaced": 177,
+          "goalsConceded": 66,
           "saves": 108,
-          "xGoalsFaced": 59.4731,
-          "goalsMinusXGoalsFaced": 3.5269,
+          "xGoalsFaced": 61.0617,
+          "goalsMinusXGoalsFaced": 4.9383,
           "goalsAddedByAction": {
-            "claiming": -0.7836,
-            "fielding": -0.435,
-            "handling": -0.4751,
-            "passing": 1.4982,
-            "shotstopping": -3.5269,
-            "sweeping": -0.1342
+            "claiming": -0.7798,
+            "fielding": -0.4391,
+            "handling": -0.5336,
+            "passing": 1.5465,
+            "shotstopping": -4.9383,
+            "sweeping": -0.1379
           },
-          "goalsAdded": -3.8566000000000003
+          "goalsAdded": -5.2822
         },
         "previousSeason": {
           "season": 2025,
@@ -35905,7 +35905,7 @@
         "xGoals": 0.4443,
         "xAssists": 1.2308999999999999,
         "keyPasses": 14,
-        "goalsAdded": 1.47
+        "goalsAdded": 1.4721000000000002
       },
       "previousSeason": {
         "season": 2025,
@@ -35942,13 +35942,13 @@
       "guaranteedCompensation": 853854,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2464,
+        "minutes": 2649,
         "goals": 1,
         "assists": 1,
-        "xGoals": 2.0128,
+        "xGoals": 2.0379,
         "xAssists": 1.3663,
         "keyPasses": 14,
-        "goalsAdded": 2.8413000000000004
+        "goalsAdded": 2.8468
       },
       "previousSeason": {
         "season": 2025,
@@ -36127,13 +36127,13 @@
       "guaranteedCompensation": 3675000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1713,
-        "goals": 6,
-        "assists": 2,
-        "xGoals": 5.1924,
-        "xAssists": 5.751,
-        "keyPasses": 58,
-        "goalsAdded": 6.1524
+        "minutes": 1817,
+        "goals": 7,
+        "assists": 5,
+        "xGoals": 5.7375,
+        "xAssists": 6.6869,
+        "keyPasses": 62,
+        "goalsAdded": 6.8245000000000005
       },
       "previousSeason": {
         "season": 2025,
@@ -36179,7 +36179,7 @@
         "xGoals": 3.0293,
         "xAssists": 1.0588,
         "keyPasses": 16,
-        "goalsAdded": 2.4428
+        "goalsAdded": 2.4425
       },
       "previousSeason": {
         "season": 2025,
@@ -36238,13 +36238,13 @@
       "guaranteedCompensation": 760260,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2872,
+        "minutes": 2970,
         "goals": 0,
         "assists": 2,
         "xGoals": 1.9364,
         "xAssists": 1.2641,
         "keyPasses": 10,
-        "goalsAdded": 6.4026
+        "goalsAdded": 6.6708
       },
       "previousSeason": {
         "season": 2025,
@@ -36609,13 +36609,13 @@
       "guaranteedCompensation": 113400,
       "currentSeason": {
         "season": 2026,
-        "minutes": 528,
+        "minutes": 553,
         "goals": 4,
         "assists": 1,
-        "xGoals": 3.1189,
+        "xGoals": 3.3532,
         "xAssists": 0.8996,
         "keyPasses": 4,
-        "goalsAdded": 2.217
+        "goalsAdded": 2.2525000000000004
       },
       "previousSeason": {
         "season": 2025,
@@ -36658,7 +36658,7 @@
         "xGoals": 20.6234,
         "xAssists": 2.5441,
         "keyPasses": 17,
-        "goalsAdded": 8.174100000000001
+        "goalsAdded": 8.1832
       },
       "previousSeason": {
         "season": 2025,
@@ -36859,13 +36859,13 @@
       "guaranteedCompensation": 671050,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2799,
+        "minutes": 2899,
         "goals": 3,
         "assists": 1,
         "xGoals": 1.0034,
-        "xAssists": 2.1025,
-        "keyPasses": 23,
-        "goalsAdded": 3.9782
+        "xAssists": 2.1726,
+        "keyPasses": 25,
+        "goalsAdded": 4.1267
       },
       "previousSeason": {
         "season": 2025,
@@ -37013,13 +37013,13 @@
       "guaranteedCompensation": 938387,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1576,
+        "minutes": 1598,
         "goals": 5,
         "assists": 3,
-        "xGoals": 6.1498,
-        "xAssists": 5.2584,
-        "keyPasses": 38,
-        "goalsAdded": 5.2227
+        "xGoals": 6.1612,
+        "xAssists": 5.3029,
+        "keyPasses": 39,
+        "goalsAdded": 5.254499999999999
       },
       "previousSeason": {
         "season": 2025,
@@ -37078,13 +37078,13 @@
       "position": "W",
       "currentSeason": {
         "season": 2026,
-        "minutes": 1196,
+        "minutes": 1299,
         "goals": 4,
         "assists": 1,
-        "xGoals": 4.5047,
-        "xAssists": 3.0791,
-        "keyPasses": 29,
-        "goalsAdded": 4.0078
+        "xGoals": 4.5792,
+        "xAssists": 3.1077,
+        "keyPasses": 30,
+        "goalsAdded": 4.135
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -37266,13 +37266,13 @@
       "guaranteedCompensation": 900500,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3688,
+        "minutes": 3791,
         "goals": 1,
         "assists": 1,
-        "xGoals": 1.4318,
+        "xGoals": 1.5221,
         "xAssists": 0.7051,
         "keyPasses": 7,
-        "goalsAdded": 5.647
+        "goalsAdded": 5.7921
       },
       "previousSeason": {
         "season": 2025,
@@ -37682,13 +37682,13 @@
       "guaranteedCompensation": 745000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1681,
+        "minutes": 1779,
         "goals": 2,
         "assists": 1,
-        "xGoals": 1.493,
-        "xAssists": 1.1434,
-        "keyPasses": 13,
-        "goalsAdded": 2.4735
+        "xGoals": 1.4678,
+        "xAssists": 1.2659,
+        "keyPasses": 14,
+        "goalsAdded": 2.8467000000000002
       },
       "previousSeason": {
         "season": 2025,
@@ -37952,13 +37952,13 @@
       "position": "DM",
       "currentSeason": {
         "season": 2026,
-        "minutes": 346,
+        "minutes": 413,
         "goals": 1,
         "assists": 0,
         "xGoals": 1.8162,
         "xAssists": 0.219,
         "keyPasses": 2,
-        "goalsAdded": 1.3106
+        "goalsAdded": 1.2654
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -38158,13 +38158,13 @@
       "guaranteedCompensation": 870000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3432,
+        "minutes": 3536,
         "goals": 1,
         "assists": 2,
-        "xGoals": 1.9137,
-        "xAssists": 1.4034,
+        "xGoals": 1.9848,
+        "xAssists": 1.3744,
         "keyPasses": 10,
-        "goalsAdded": 5.339700000000001
+        "goalsAdded": 5.475300000000001
       },
       "previousSeason": {
         "season": 2025,
@@ -38301,13 +38301,13 @@
       "guaranteedCompensation": 444375,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2490,
-        "goals": 10,
+        "minutes": 2683,
+        "goals": 11,
         "assists": 5,
-        "xGoals": 12.8922,
-        "xAssists": 4.0698,
-        "keyPasses": 21,
-        "goalsAdded": 6.73
+        "xGoals": 13.1322,
+        "xAssists": 4.1861,
+        "keyPasses": 23,
+        "goalsAdded": 6.7235
       },
       "previousSeason": {
         "season": 2025,
@@ -38388,13 +38388,13 @@
       "guaranteedCompensation": 11152852,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3010,
+        "minutes": 3108,
         "goals": 9,
         "assists": 10,
-        "xGoals": 13.0711,
-        "xAssists": 7.5525,
+        "xGoals": 13.2068,
+        "xAssists": 7.5535,
         "keyPasses": 65,
-        "goalsAdded": 12.1875
+        "goalsAdded": 12.2743
       },
       "previousSeason": {
         "season": 2025,
@@ -38738,13 +38738,13 @@
       "guaranteedCompensation": 922000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3006,
+        "minutes": 3104,
         "goals": 0,
         "assists": 1,
         "xGoals": 1.0501,
         "xAssists": 1.9484,
         "keyPasses": 22,
-        "goalsAdded": 4.856199999999999
+        "goalsAdded": 5.0244
       },
       "previousSeason": {
         "season": 2025,
@@ -39070,13 +39070,13 @@
       "guaranteedCompensation": 152000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2857,
+        "minutes": 2960,
         "goals": 6,
         "assists": 4,
         "xGoals": 4.7407,
-        "xAssists": 6.5788,
-        "keyPasses": 50,
-        "goalsAdded": 7.6857999999999995
+        "xAssists": 6.7315,
+        "keyPasses": 52,
+        "goalsAdded": 7.7731
       },
       "previousSeason": {
         "season": 2025,
@@ -39379,13 +39379,13 @@
       "guaranteedCompensation": 89025,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3094,
+        "minutes": 3198,
         "goals": 0,
         "assists": 1,
         "xGoals": 0.1333,
         "xAssists": 2.3065,
         "keyPasses": 31,
-        "goalsAdded": 4.8393999999999995
+        "goalsAdded": 5.0222
       },
       "previousSeason": {
         "season": 2025,
@@ -39619,13 +39619,13 @@
       "guaranteedCompensation": 1230000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1288,
+        "minutes": 1309,
         "goals": 1,
         "assists": 0,
         "xGoals": 1.7882,
         "xAssists": 0.948,
         "keyPasses": 4,
-        "goalsAdded": 3.6414
+        "goalsAdded": 3.6502
       },
       "previousSeason": {
         "season": 2025,
@@ -39982,13 +39982,13 @@
       "guaranteedCompensation": 5152504,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2064,
-        "goals": 9,
+        "minutes": 2139,
+        "goals": 11,
         "assists": 6,
-        "xGoals": 6.6843,
-        "xAssists": 7.1972,
-        "keyPasses": 51,
-        "goalsAdded": 4.4604
+        "xGoals": 8.0107,
+        "xAssists": 7.2686,
+        "keyPasses": 53,
+        "goalsAdded": 4.6521
       },
       "previousSeason": {
         "season": 2025,
@@ -40208,13 +40208,13 @@
       "guaranteedCompensation": 693333,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3643,
+        "minutes": 3845,
         "goals": 1,
         "assists": 0,
-        "xGoals": 0.8717,
+        "xGoals": 1.2626,
         "xAssists": 0.1584,
         "keyPasses": 1,
-        "goalsAdded": 5.6155
+        "goalsAdded": 5.8438
       },
       "previousSeason": {
         "season": 2025,
@@ -40251,13 +40251,13 @@
       "guaranteedCompensation": 4268039,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1608,
+        "minutes": 1773,
         "goals": 6,
         "assists": 7,
-        "xGoals": 6.6002,
-        "xAssists": 6.8376,
-        "keyPasses": 44,
-        "goalsAdded": 5.8258
+        "xGoals": 6.8285,
+        "xAssists": 6.8627,
+        "keyPasses": 45,
+        "goalsAdded": 6.0863
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -40286,13 +40286,13 @@
       "guaranteedCompensation": 881400,
       "currentSeason": {
         "season": 2026,
-        "minutes": 1315,
+        "minutes": 1331,
         "goals": 1,
         "assists": 2,
         "xGoals": 1.2842,
         "xAssists": 2.9753,
         "keyPasses": 20,
-        "goalsAdded": 2.5353
+        "goalsAdded": 2.5168
       },
       "previousSeason": {
         "season": 2025,
@@ -40330,13 +40330,13 @@
       "guaranteedCompensation": 121733,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2008,
+        "minutes": 2085,
         "goals": 10,
         "assists": 5,
-        "xGoals": 9.3999,
-        "xAssists": 2.6967,
+        "xGoals": 9.3569,
+        "xAssists": 2.6821,
         "keyPasses": 17,
-        "goalsAdded": 5.4961
+        "goalsAdded": 5.492800000000001
       },
       "previousSeason": {
         "season": 2025,
@@ -40401,7 +40401,7 @@
         "xGoals": 0.6878,
         "xAssists": 0.2212,
         "keyPasses": 5,
-        "goalsAdded": 0.242
+        "goalsAdded": 0.24289999999999998
       },
       "previousSeason": {
         "season": 2025,
@@ -40439,13 +40439,13 @@
       "guaranteedCompensation": 391763,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2562,
+        "minutes": 2764,
         "goals": 3,
         "assists": 4,
-        "xGoals": 3.1434,
-        "xAssists": 3.8459,
-        "keyPasses": 26,
-        "goalsAdded": 4.0982
+        "xGoals": 3.1445,
+        "xAssists": 3.9981,
+        "keyPasses": 27,
+        "goalsAdded": 4.3587
       },
       "previousSeason": {
         "season": 2025,
@@ -40480,13 +40480,13 @@
       "position": "W",
       "currentSeason": {
         "season": 2026,
-        "minutes": 81,
+        "minutes": 93,
         "goals": 0,
         "assists": 0,
         "xGoals": 0,
         "xAssists": 0.1277,
         "keyPasses": 1,
-        "goalsAdded": 0.0475
+        "goalsAdded": 0.0516
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -40758,13 +40758,13 @@
       "guaranteedCompensation": 975000,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3180,
+        "minutes": 3284,
         "goals": 1,
         "assists": 0,
         "xGoals": 2.6401,
         "xAssists": 0.1748,
         "keyPasses": 3,
-        "goalsAdded": 5.342600000000001
+        "goalsAdded": 5.555400000000001
       },
       "previousSeason": {
         "season": 2025,
@@ -40994,7 +40994,7 @@
       "guaranteedCompensation": 113400,
       "currentSeason": {
         "season": 2026,
-        "minutes": 426,
+        "minutes": 432,
         "goals": 0,
         "assists": 2,
         "xGoals": 0.7535,
@@ -41115,13 +41115,13 @@
       "position": "FB",
       "currentSeason": {
         "season": 2026,
-        "minutes": 545,
+        "minutes": 636,
         "goals": 0,
         "assists": 2,
-        "xGoals": 0.2935,
-        "xAssists": 1.3611,
+        "xGoals": 0.3532,
+        "xAssists": 1.318,
         "keyPasses": 11,
-        "goalsAdded": 0.6873
+        "goalsAdded": 0.8652
       }
     },
     {
@@ -41341,7 +41341,7 @@
         "xGoals": 5.7651,
         "xAssists": 1.6431,
         "keyPasses": 15,
-        "goalsAdded": 1.3419000000000003
+        "goalsAdded": 1.3434
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -41400,13 +41400,13 @@
       "guaranteedCompensation": 463333,
       "currentSeason": {
         "season": 2026,
-        "minutes": 847,
+        "minutes": 887,
         "goals": 0,
         "assists": 0,
         "xGoals": 0.1363,
-        "xAssists": 0.2202,
+        "xAssists": 0.2254,
         "keyPasses": 6,
-        "goalsAdded": -0.48999999999999994
+        "goalsAdded": -0.4879999999999999
       },
       "previousSeason": {
         "season": 2025,
@@ -41494,7 +41494,7 @@
         "xGoals": 4.1481,
         "xAssists": 1.2677,
         "keyPasses": 11,
-        "goalsAdded": 3.2009000000000003
+        "goalsAdded": 3.2190000000000003
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -41851,13 +41851,13 @@
       "guaranteedCompensation": 89309,
       "currentSeason": {
         "season": 2026,
-        "minutes": 953,
+        "minutes": 961,
         "goals": 1,
         "assists": 1,
         "xGoals": 0.307,
         "xAssists": 0.3611,
         "keyPasses": 3,
-        "goalsAdded": 1.1345999999999998
+        "goalsAdded": 1.1545
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -41884,13 +41884,13 @@
       "guaranteedCompensation": 333333,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3357,
+        "minutes": 3559,
         "goals": 1,
         "assists": 0,
         "xGoals": 1.5882,
         "xAssists": 1.2706,
         "keyPasses": 13,
-        "goalsAdded": 1.6256
+        "goalsAdded": 1.4857
       },
       "previousSeason": {
         "season": 2025,
@@ -42247,13 +42247,13 @@
       "position": "W",
       "currentSeason": {
         "season": 2026,
-        "minutes": 686,
+        "minutes": 702,
         "goals": 2,
         "assists": 1,
         "xGoals": 1.3677,
         "xAssists": 0.5792,
         "keyPasses": 6,
-        "goalsAdded": 1.1795
+        "goalsAdded": 1.2533
       },
       "rosterProfile": {
         "snapshotDate": "2026-09-15",
@@ -42390,13 +42390,13 @@
       "guaranteedCompensation": 658250,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2011,
+        "minutes": 2109,
         "goals": 0,
         "assists": 1,
         "xGoals": 0.3273,
-        "xAssists": 2.0744,
-        "keyPasses": 21,
-        "goalsAdded": 2.2947
+        "xAssists": 2.2575,
+        "keyPasses": 23,
+        "goalsAdded": 2.616
       },
       "previousSeason": {
         "season": 2025,
@@ -42434,7 +42434,7 @@
       "guaranteedCompensation": 841818,
       "currentSeason": {
         "season": 2026,
-        "minutes": 3510,
+        "minutes": 3614,
         "goals": 0,
         "assists": 1,
         "xGoals": 0,
@@ -42453,20 +42453,20 @@
       "goalkeeperMetrics": {
         "currentSeason": {
           "season": 2026,
-          "shotsFaced": 125,
-          "goalsConceded": 32,
-          "saves": 85,
-          "xGoalsFaced": 40.4877,
-          "goalsMinusXGoalsFaced": -8.4877,
+          "shotsFaced": 129,
+          "goalsConceded": 34,
+          "saves": 87,
+          "xGoalsFaced": 41.7869,
+          "goalsMinusXGoalsFaced": -7.7869,
           "goalsAddedByAction": {
             "claiming": -0.003,
-            "fielding": 0.1395,
-            "handling": 0.099,
-            "passing": 2.8505,
-            "shotstopping": 8.4877,
-            "sweeping": 0.4568
+            "fielding": 0.152,
+            "handling": 0.0711,
+            "passing": 2.9509,
+            "shotstopping": 7.7869,
+            "sweeping": 0.4681
           },
-          "goalsAdded": 12.0305
+          "goalsAdded": 11.426
         },
         "previousSeason": {
           "season": 2025,
@@ -43000,13 +43000,13 @@
       "guaranteedCompensation": 453799,
       "currentSeason": {
         "season": 2026,
-        "minutes": 2884,
+        "minutes": 2988,
         "goals": 3,
         "assists": 3,
-        "xGoals": 1.1418,
+        "xGoals": 1.2318,
         "xAssists": 4.5128,
         "keyPasses": 39,
-        "goalsAdded": 4.8566
+        "goalsAdded": 5.081099999999999
       },
       "previousSeason": {
         "season": 2025,

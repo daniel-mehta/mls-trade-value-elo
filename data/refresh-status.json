@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulRefresh": "2026-11-30T08:42:30.000Z",
+  "lastSuccessfulRefresh": "2026-12-07T08:35:15.000Z",
   "currentSeason": 2026,
   "previousSeason": 2025,
   "substantiveDataChanged": true,
-  "playerVersion": "sha256:55bea79ed56219c719e810afdc960390776f56b181061ad30d18ccfb6f025111",
-  "poolVersion": "sha256:0eade03cb20da153d45ed974dd4b0d05e25ad01c766c3a8848ffd055e9168c12",
+  "playerVersion": "sha256:164e74eccef78c7e5e4794f35f75182f7172a67e180aefe161218f5511e9c602",
+  "poolVersion": "sha256:4cdac2ecd1e86b5920d0546770887fd23043fd69bf3b6a64b87cab43681b9625",
   "playerCount": 1140,
-  "poolCount": 366
+  "poolCount": 367
 }
